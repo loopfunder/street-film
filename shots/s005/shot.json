@@ -1,0 +1,82 @@
+{
+  "shot_id": "s005",
+  "title": "Delancey Corner Bollards",
+  "note": "Knee-high slow push toward the cast-iron kerb bollards at the Delancey Street corner in crisp morning light.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 330,
+  "frame_end": 393,
+  "lens_mm": 50,
+  "lighting_preset": "morning",
+  "placed_parts": [
+    "a001"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 330,
+      "position": [
+        17.8,
+        0.88,
+        7.6
+      ],
+      "rotation_deg": [
+        -3.56,
+        -15.65,
+        0
+      ]
+    },
+    {
+      "frame": 346,
+      "position": [
+        17.88,
+        0.867,
+        7.311
+      ],
+      "rotation_deg": [
+        -3.63,
+        -15.66,
+        0
+      ]
+    },
+    {
+      "frame": 362,
+      "position": [
+        18.056,
+        0.839,
+        6.679
+      ],
+      "rotation_deg": [
+        -3.84,
+        -15.68,
+        0
+      ]
+    },
+    {
+      "frame": 377,
+      "position": [
+        18.22,
+        0.813,
+        6.089
+      ],
+      "rotation_deg": [
+        -4.1,
+        -15.71,
+        0
+      ]
+    },
+    {
+      "frame": 393,
+      "position": [
+        18.3,
+        0.8,
+        5.8
+      ],
+      "rotation_deg": [
+        -4.26,
+        -15.73,
+        0
+      ]
+    }
+  ]
+}
