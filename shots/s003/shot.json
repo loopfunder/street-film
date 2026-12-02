@@ -1,0 +1,56 @@
+{
+  "shot_id": "s003",
+  "title": "Dressed Stone Window Reveal",
+  "note": "Measured vertical crane rising past the limestone belt course to frame the arched Level 1 brownstone window bay in morning light.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 174,
+  "frame_end": 245,
+  "lens_mm": 52,
+  "lighting_preset": "morning",
+  "placed_parts": [
+    "a002"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 174,
+      "position": [
+        3.55,
+        3.95,
+        7.4
+      ],
+      "rotation_deg": [
+        9.4,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 210,
+      "position": [
+        3.55,
+        4.55,
+        7.25
+      ],
+      "rotation_deg": [
+        4.8,
+        0,
+        0
+      ]
+    },
+    {
+      "frame": 245,
+      "position": [
+        3.55,
+        5.15,
+        7.1
+      ],
+      "rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}
