@@ -45,8 +45,8 @@ jobs:
               cp "$dir/shot.json" "_site/shots/$id/"
             fi
           done
-          for shotfile in shots/world.jpg shots/world-mobile.jpg shots/replay.webm shots/replay.jpg; do
-            if [ -f "$shotfile" ]; then cp "$shotfile" "_site/$shotfile"; fi
+          for shotfile in world.jpg world-mobile.jpg replay.webm replay.jpg; do
+            if [ -f "media/$shotfile" ]; then cp "media/$shotfile" "_site/shots/$shotfile"; fi
           done
           if [ -d shots/stills ]; then cp -R shots/stills _site/shots/; fi
           for extra in release thumbs; do

@@ -22,6 +22,7 @@
     "docs/**",
     "src/**",
     "thumbs/**",
+    "media/**",
     "release/**",
     "shots/index.json",
     "shots/stills/**",
