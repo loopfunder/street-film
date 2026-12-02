@@ -1,0 +1,69 @@
+{
+  "item_id": "s023",
+  "title": "Quiet Ironwork at Nightfall",
+  "act": "Act IV · Blue Hour & Closing",
+  "brief": "Act IV · Blue Hour & Closing — Quiet Ironwork at Nightfall. Drift gently past the Delancey corner bollards toward the shadowed silhouette of the fire-escape balcony against the indigo sky.\n\nSubmit shots/s023/shot.json covering frames 1668 to 1735 (68 frames at 24 fps) in scene \"orchard-street\" using lighting in [blue-hour] and lens 40 to 68 mm. Reference placed parts [a003, a001] and keep the fire-escape balcony stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s023/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S023 (Quiet Ironwork at Nightfall) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 1668..1735 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the fire-escape balcony stays inside frame) hold on every frame.",
+  "slot_path": "shots/s023/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "tier": "starter",
+    "act": "Act IV · Blue Hour & Closing",
+    "scene": "orchard-street",
+    "frame_start": 1668,
+    "frame_end": 1735,
+    "duration_frames": 68,
+    "min_frames": 68,
+    "max_frames": 68,
+    "lens_range_mm": [
+      40,
+      68
+    ],
+    "allowed_lighting": [
+      "blue-hour"
+    ],
+    "required_parts": [
+      "a003",
+      "a001"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the fire-escape balcony",
+        "target": [
+          14.5,
+          4.5,
+          0.62
+        ],
+        "min_margin": 0.08
+      }
+    ]
+  },
+  "detail": {
+    "summary": "Drift gently past the Delancey corner bollards toward the shadowed silhouette of the fire-escape balcony against the indigo sky.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Calm evening close-medium study before the final closing wide."
+    },
+    "preview": "thumbs/slot-s023.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s023/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 1668 to 1735 (68 frames, 2.8 s @ 24 fps).",
+      "Lens 40 to 68 mm; lighting preset in [blue-hour].",
+      "Include placed parts [a003, a001]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the fire-escape balcony stays inside frame."
+    ]
+  }
+}

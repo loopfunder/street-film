@@ -1,0 +1,1107 @@
+{
+  "version": 1,
+  "project": "street-film",
+  "film_title": "Orchard Street to the Towers",
+  "fps": 24,
+  "total_storyboard_frames": 1824,
+  "total_storyboard_seconds": 76,
+  "release_video": "release/street-film-v0.mp4",
+  "counts": {
+    "total": 24,
+    "built": 6,
+    "open": 18
+  },
+  "credits": [
+    {
+      "shot_id": "s001",
+      "title": "Opening Wide at Dawn",
+      "scene": "orchard-street",
+      "lighting": "dawn",
+      "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s002",
+      "title": "First Light on the Stoop",
+      "scene": "orchard-street",
+      "lighting": "morning",
+      "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s004",
+      "title": "Shadows Under the Fire Escape",
+      "scene": "orchard-street",
+      "lighting": "afternoon",
+      "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s013",
+      "title": "Skyline Approach at Golden Hour",
+      "scene": "blender-city",
+      "lighting": "golden-hour",
+      "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s015",
+      "title": "Avenue Beneath the Spire and Clock",
+      "scene": "blender-city",
+      "lighting": "dusk",
+      "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s024",
+      "title": "Closing Wide in Blue Hour",
+      "scene": "blender-city",
+      "lighting": "blue-hour",
+      "maker": "~film-seed"
+    }
+  ],
+  "items": [
+    {
+      "id": "s001",
+      "item_id": "s001",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "Opening Wide at Dawn",
+      "tier": "standard",
+      "points": 3,
+      "scene": "orchard-street",
+      "frame_start": 0,
+      "frame_end": 95,
+      "duration_frames": 96,
+      "duration_seconds": 4,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:05:00Z",
+      "preview": "shots/stills/s001.jpg",
+      "detail": {
+        "summary": "A quiet, slow lateral dolly along empty 103 Orchard Street as first dawn light brushes the red-brick facade, brownstone stoop, window bay, fire escape, and corner kerb bollards.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Establishes the entire tenement block and morning atmosphere with a steady wide tracking move."
+        },
+        "preview": "shots/stills/s001.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s001/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 0 to 95 (96 frames, 4.0 s @ 24 fps).",
+          "Lens 24 to 38 mm; lighting preset in [dawn, morning].",
+          "Include placed parts [a026, a002, a003, a001]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame; the fire-escape balcony stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s001/shot.json",
+        "title": "Opening Wide at Dawn",
+        "note": "Slow lateral dolly along empty 103 Orchard Street in soft rose-amber dawn light.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 0,
+        "frame_end": 95,
+        "duration_frames": 96,
+        "duration_seconds": 4,
+        "lens_mm": 28,
+        "lighting_preset": "dawn",
+        "placed_parts": [
+          "a026",
+          "a002",
+          "a003",
+          "a001"
+        ],
+        "keyframes": 5,
+        "travel_m": 4.64,
+        "peak_speed_m_s": 1.42,
+        "peak_accel_m_s2": 1.62,
+        "peak_ang_speed_deg_s": 2.67,
+        "peak_ang_accel_deg_s2": 3.12,
+        "bytes": 1269
+      }
+    },
+    {
+      "id": "s002",
+      "item_id": "s002",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "First Light on the Stoop",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 96,
+      "frame_end": 173,
+      "duration_frames": 78,
+      "duration_seconds": 3.25,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:12:00Z",
+      "preview": "shots/stills/s002.jpg",
+      "detail": {
+        "summary": "An intimate sidewalk glide past the brownstone entry stoop as angled morning sun traces the bullnose sandstone steps, scrolled iron balusters, and brass newel collars.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "A short, calm camera arc keeping the stoop squarely in frame makes an approachable starter shot."
+        },
+        "preview": "shots/stills/s002.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s002/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 96 to 173 (78 frames, 3.3 s @ 24 fps).",
+          "Lens 38 to 65 mm; lighting preset in [dawn, morning].",
+          "Include placed parts [a026]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s002/shot.json",
+        "title": "First Light on the Stoop",
+        "note": "Unhurried sidewalk glide past the brownstone entry stoop as morning light grazes the balusters.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 96,
+        "frame_end": 173,
+        "duration_frames": 78,
+        "duration_seconds": 3.25,
+        "lens_mm": 48,
+        "lighting_preset": "morning",
+        "placed_parts": [
+          "a026",
+          "a002"
+        ],
+        "keyframes": 5,
+        "travel_m": 3.02,
+        "peak_speed_m_s": 1.12,
+        "peak_accel_m_s2": 1.66,
+        "peak_ang_speed_deg_s": 13.23,
+        "peak_ang_accel_deg_s2": 18.09,
+        "bytes": 1281
+      }
+    },
+    {
+      "id": "s003",
+      "item_id": "s003",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "Dressed Stone Window Reveal",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 174,
+      "frame_end": 245,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s003.svg",
+      "detail": {
+        "summary": "A measured vertical crane rising past the ground-floor limestone belt course to rest on the arched brownstone window bay and its reflected morning sky.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "A smooth single-axis rise aimed cleanly at the window hood keeps motion simple and calm."
+        },
+        "preview": "thumbs/slot-s003.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s003/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 174 to 245 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 45 to 75 mm; lighting preset in [dawn, morning].",
+          "Include placed parts [a002]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the window bay stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s004",
+      "item_id": "s004",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "Shadows Under the Fire Escape",
+      "tier": "standard",
+      "points": 3,
+      "scene": "orchard-street",
+      "frame_start": 246,
+      "frame_end": 329,
+      "duration_frames": 84,
+      "duration_seconds": 3.5,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:18:00Z",
+      "preview": "shots/stills/s004.jpg",
+      "detail": {
+        "summary": "A low upward drift along the sidewalk beneath the cast-iron fire-escape balcony as slatted floor grating casts crisp diagonal shadows onto the brick wall.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Balances an upward glance with gentle forward motion while holding the balcony grate cleanly inside frame."
+        },
+        "preview": "shots/stills/s004.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s004/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 246 to 329 (84 frames, 3.5 s @ 24 fps).",
+          "Lens 35 to 58 mm; lighting preset in [morning, afternoon].",
+          "Include placed parts [a003, a002]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the fire-escape balcony stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s004/shot.json",
+        "title": "Shadows Under the Fire Escape",
+        "note": "Quiet upward-glancing sidewalk drift beneath the cast-iron fire-escape balcony and brick relief.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 246,
+        "frame_end": 329,
+        "duration_frames": 84,
+        "duration_seconds": 3.5,
+        "lens_mm": 42,
+        "lighting_preset": "afternoon",
+        "placed_parts": [
+          "a003",
+          "a002",
+          "a001"
+        ],
+        "keyframes": 5,
+        "travel_m": 4.63,
+        "peak_speed_m_s": 1.63,
+        "peak_accel_m_s2": 2.1,
+        "peak_ang_speed_deg_s": 12.48,
+        "peak_ang_accel_deg_s2": 17.19,
+        "bytes": 1305
+      }
+    },
+    {
+      "id": "s005",
+      "item_id": "s005",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "Delancey Corner Bollards",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 330,
+      "frame_end": 393,
+      "duration_frames": 64,
+      "duration_seconds": 2.67,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s005.svg",
+      "detail": {
+        "summary": "A knee-high slow push toward the matched pair of fluted cast-iron kerb bollards at the Delancey Street apron, letting the granite sidewalk texture fill the foreground.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Short focal-length push at pedestrian scale around a compact corner subject."
+        },
+        "preview": "thumbs/slot-s005.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s005/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 330 to 393 (64 frames, 2.7 s @ 24 fps).",
+          "Lens 40 to 70 mm; lighting preset in [morning].",
+          "Include placed parts [a001]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the corner bollards stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s006",
+      "item_id": "s006",
+      "act": "Act I · Dawn on Orchard Street",
+      "title": "South Facade Elevation Glide",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 394,
+      "frame_end": 455,
+      "duration_frames": 62,
+      "duration_seconds": 2.58,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s006.svg",
+      "detail": {
+        "summary": "A level eye-height pass across the southern storefront bay connecting the stoop handrails to the upper-floor window rhythm in clear morning light.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Steady parallel tracking shot along the sidewalk with gentle panning."
+        },
+        "preview": "thumbs/slot-s006.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s006/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 394 to 455 (62 frames, 2.6 s @ 24 fps).",
+          "Lens 28 to 45 mm; lighting preset in [morning].",
+          "Include placed parts [a026, a002]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s007",
+      "item_id": "s007",
+      "act": "Act II · Street Details",
+      "title": "Wrought-Iron Baluster Study",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 456,
+      "frame_end": 527,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s007.svg",
+      "detail": {
+        "summary": "A slow horizontal drift parallel to the fire-escape railing scrollwork, letting parallax separate the front balusters from the mortar joints behind them.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Tight framing with slow lateral translation highlights foreground metalwork parallax."
+        },
+        "preview": "thumbs/slot-s007.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s007/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 456 to 527 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 45 to 75 mm; lighting preset in [morning, afternoon].",
+          "Include placed parts [a003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the fire-escape balcony stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s008",
+      "item_id": "s008",
+      "act": "Act II · Street Details",
+      "title": "Steps in Afternoon Sun",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 528,
+      "frame_end": 599,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s008.svg",
+      "detail": {
+        "summary": "A quiet descending angle from the stoop landing back down to the sidewalk slab as warm afternoon shadows lengthen across the sandstone treads.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Controlled diagonal move keeping the entry stoop anchored in the lower third."
+        },
+        "preview": "thumbs/slot-s008.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s008/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 528 to 599 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 35 to 60 mm; lighting preset in [afternoon].",
+          "Include placed parts [a026]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s009",
+      "item_id": "s009",
+      "act": "Act II · Street Details",
+      "title": "Mid-Facade Brick Rhythm",
+      "tier": "standard",
+      "points": 3,
+      "scene": "orchard-street",
+      "frame_start": 600,
+      "frame_end": 675,
+      "duration_frames": 76,
+      "duration_seconds": 3.17,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s009.svg",
+      "detail": {
+        "summary": "A smooth second-storey traverse across the central window bays linking the dressed limestone hood on the west end to the cast-iron balcony on the east.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Longer elevated tracking path demands smooth speed transitions and clean framing."
+        },
+        "preview": "thumbs/slot-s009.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s009/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 600 to 675 (76 frames, 3.2 s @ 24 fps).",
+          "Lens 32 to 55 mm; lighting preset in [afternoon].",
+          "Include placed parts [a002, a003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: mid facade center stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s010",
+      "item_id": "s010",
+      "act": "Act II · Street Details",
+      "title": "Curbline Looking South",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 676,
+      "frame_end": 743,
+      "duration_frames": 68,
+      "duration_seconds": 2.83,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s010.svg",
+      "detail": {
+        "summary": "From the Delancey kerb bollards, look back along the entire granite curb and shadowed brick elevation as the afternoon sun drops toward the roofline.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Uses perspective depth along the curb with minimal camera rotation."
+        },
+        "preview": "thumbs/slot-s010.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s010/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 676 to 743 (68 frames, 2.8 s @ 24 fps).",
+          "Lens 35 to 60 mm; lighting preset in [afternoon, golden-hour].",
+          "Include placed parts [a001, a003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the corner bollards stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s011",
+      "item_id": "s011",
+      "act": "Act II · Street Details",
+      "title": "Cornice Against the Sky",
+      "tier": "standard",
+      "points": 3,
+      "scene": "orchard-street",
+      "frame_start": 744,
+      "frame_end": 819,
+      "duration_frames": 76,
+      "duration_seconds": 3.17,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s011.svg",
+      "detail": {
+        "summary": "Tilt gently upward from the upper window courses to the pressed-zinc roof cornice as warm late-day light turns the brick face deep ochre.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Smooth combined crane and upward tilt without exceeding calm angular acceleration."
+        },
+        "preview": "thumbs/slot-s011.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s011/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 744 to 819 (76 frames, 3.2 s @ 24 fps).",
+          "Lens 28 to 45 mm; lighting preset in [afternoon, golden-hour].",
+          "Include placed parts [a002, a003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: upper facade and cornice stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s012",
+      "item_id": "s012",
+      "act": "Act II · Street Details",
+      "title": "Parting Glance at Orchard Street",
+      "tier": "standard",
+      "points": 3,
+      "scene": "orchard-street",
+      "frame_start": 820,
+      "frame_end": 895,
+      "duration_frames": 76,
+      "duration_seconds": 3.17,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s012.svg",
+      "detail": {
+        "summary": "A slow pull-back across the roadway framing the full 103 Orchard Street facade in warm golden light before cutting outward to the tower district.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Clean transitional pull-back holding all four placed street elements inside a calm wide frame."
+        },
+        "preview": "thumbs/slot-s012.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s012/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 820 to 895 (76 frames, 3.2 s @ 24 fps).",
+          "Lens 24 to 38 mm; lighting preset in [golden-hour].",
+          "Include placed parts [a026, a001, a002, a003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame; the corner bollards stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s013",
+      "item_id": "s013",
+      "act": "Act III · The City at Dusk",
+      "title": "Skyline Approach at Golden Hour",
+      "tier": "showcase",
+      "points": 6,
+      "scene": "blender-city",
+      "frame_start": 896,
+      "frame_end": 991,
+      "duration_frames": 96,
+      "duration_seconds": 4,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:25:00Z",
+      "preview": "shots/stills/s013.jpg",
+      "detail": {
+        "summary": "A stately, unhurried glide across the harbor apron as the six Blender towers emerge together in low golden light, copper domes catching the last warmth.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 35,
+          "model": "heavy",
+          "why": "Choreographs a sweeping city-scale arc keeping the full six-tower silhouette composed and steady."
+        },
+        "preview": "shots/stills/s013.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s013/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 896 to 991 (96 frames, 4.0 s @ 24 fps).",
+          "Lens 30 to 48 mm; lighting preset in [golden-hour, dusk].",
+          "Include placed parts [p001, p002, p003, p013, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Beacon Spire crown stays inside frame; the Spiral Belfry stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s013/shot.json",
+        "title": "Skyline Approach at Golden Hour",
+        "note": "Unhurried harbor approach as the six Blender towers catch low amber sunlight over the grid.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 896,
+        "frame_end": 991,
+        "duration_frames": 96,
+        "duration_seconds": 4,
+        "lens_mm": 36,
+        "lighting_preset": "golden-hour",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 5,
+        "travel_m": 26.83,
+        "peak_speed_m_s": 8.22,
+        "peak_accel_m_s2": 9.39,
+        "peak_ang_speed_deg_s": 0.71,
+        "peak_ang_accel_deg_s2": 0.91,
+        "bytes": 1339
+      }
+    },
+    {
+      "id": "s014",
+      "item_id": "s014",
+      "act": "Act III · The City at Dusk",
+      "title": "Lighthouse and Observatory Harbor Edge",
+      "tier": "standard",
+      "points": 3,
+      "scene": "blender-city",
+      "frame_start": 992,
+      "frame_end": 1067,
+      "duration_frames": 76,
+      "duration_seconds": 3.17,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s014.svg",
+      "detail": {
+        "summary": "Glide past the fluted Harbor Lighthouse and across the plaza toward the ribbed copper dome and projecting brass telescope of the Observatory.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Connects two waterfront starter landmarks with a calm mid-height lateral pass."
+        },
+        "preview": "thumbs/slot-s014.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s014/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 992 to 1067 (76 frames, 3.2 s @ 24 fps).",
+          "Lens 35 to 60 mm; lighting preset in [golden-hour, dusk].",
+          "Include placed parts [p013, p014]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Observatory Dome stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s015",
+      "item_id": "s015",
+      "act": "Act III · The City at Dusk",
+      "title": "Avenue Beneath the Spire and Clock",
+      "tier": "showcase",
+      "points": 6,
+      "scene": "blender-city",
+      "frame_start": 1068,
+      "frame_end": 1159,
+      "duration_frames": 92,
+      "duration_seconds": 3.83,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:32:00Z",
+      "preview": "shots/stills/s015.jpg",
+      "detail": {
+        "summary": "Move quietly along the central boulevard at dusk as the Beacon Spire crown lantern and Meridian Clock Tower dials warm into amber glow against deep twilight.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 35,
+          "model": "heavy",
+          "why": "Threading the avenue corridor while tilting smoothly up toward two tall landmarks requires exact clearance."
+        },
+        "preview": "shots/stills/s015.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s015/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1068 to 1159 (92 frames, 3.8 s @ 24 fps).",
+          "Lens 28 to 45 mm; lighting preset in [dusk].",
+          "Include placed parts [p001, p002, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Meridian Clock dials stays inside frame; the Beacon Spire shaft stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s015/shot.json",
+        "title": "Avenue Beneath the Spire and Clock",
+        "note": "Quiet twilight glide approaching the glowing Meridian clock dials and Beacon Spire crown.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 1068,
+        "frame_end": 1159,
+        "duration_frames": 92,
+        "duration_seconds": 3.83,
+        "lens_mm": 32,
+        "lighting_preset": "dusk",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 5,
+        "travel_m": 22.9,
+        "peak_speed_m_s": 7.34,
+        "peak_accel_m_s2": 8.7,
+        "peak_ang_speed_deg_s": 0.59,
+        "peak_ang_accel_deg_s2": 0.84,
+        "bytes": 1343
+      }
+    },
+    {
+      "id": "s016",
+      "item_id": "s016",
+      "act": "Act III · The City at Dusk",
+      "title": "Conservatory Vaults in Twilight",
+      "tier": "standard",
+      "points": 3,
+      "scene": "blender-city",
+      "frame_start": 1160,
+      "frame_end": 1231,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s016.svg",
+      "detail": {
+        "summary": "Orbit gently around the Glass Conservatory as its swept cast-iron ribs silhouette against the warming interior atrium and glowing upper cupola.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Controlled curved arc around a single radial glasshouse landmark."
+        },
+        "preview": "thumbs/slot-s016.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s016/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1160 to 1231 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 38 to 65 mm; lighting preset in [dusk].",
+          "Include placed parts [p003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Glass Conservatory cupola stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s017",
+      "item_id": "s017",
+      "act": "Act III · The City at Dusk",
+      "title": "Bells of the Spiral Belfry",
+      "tier": "standard",
+      "points": 3,
+      "scene": "blender-city",
+      "frame_start": 1232,
+      "frame_end": 1303,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s017.svg",
+      "detail": {
+        "summary": "Ascend smoothly beside the helical stone buttresses of the Spiral Belfry to frame the four suspended bronze bells inside the illuminated open arches.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Vertical rise along the helical exterior keeping the open belfry chamber centered."
+        },
+        "preview": "thumbs/slot-s017.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s017/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1232 to 1303 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 40 to 70 mm; lighting preset in [dusk].",
+          "Include placed parts [p015]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the belfry arches and bells stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s018",
+      "item_id": "s018",
+      "act": "Act III · The City at Dusk",
+      "title": "Clock Dials Over the Cross-Street",
+      "tier": "standard",
+      "points": 3,
+      "scene": "blender-city",
+      "frame_start": 1304,
+      "frame_end": 1375,
+      "duration_frames": 72,
+      "duration_seconds": 3,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s018.svg",
+      "detail": {
+        "summary": "Look across the boulevard from the Conservatory terraces toward the illuminated Roman dial of the Meridian Clock Tower as dusk deepens.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Steady foreground-to-background framing linking two adjacent towers across a 12 m street."
+        },
+        "preview": "thumbs/slot-s018.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s018/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1304 to 1375 (72 frames, 3.0 s @ 24 fps).",
+          "Lens 35 to 60 mm; lighting preset in [dusk, blue-hour].",
+          "Include placed parts [p002, p003]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Meridian Clock dials stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s019",
+      "item_id": "s019",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "Fresnel Beacon at Blue Hour",
+      "tier": "starter",
+      "points": 1,
+      "scene": "blender-city",
+      "frame_start": 1376,
+      "frame_end": 1445,
+      "duration_frames": 70,
+      "duration_seconds": 2.92,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s019.svg",
+      "detail": {
+        "summary": "Hold a quiet maritime watch below the Harbor Lighthouse as its glowing Fresnel lens shines steadily over the dark stone breakwater.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Minimal gentle drift focused on the glowing lantern room."
+        },
+        "preview": "thumbs/slot-s019.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s019/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1376 to 1445 (70 frames, 2.9 s @ 24 fps).",
+          "Lens 35 to 60 mm; lighting preset in [blue-hour].",
+          "Include placed parts [p013]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the lighthouse Fresnel lantern stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s020",
+      "item_id": "s020",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "West Avenue Nocturne",
+      "tier": "standard",
+      "points": 3,
+      "scene": "blender-city",
+      "frame_start": 1446,
+      "frame_end": 1519,
+      "duration_frames": 74,
+      "duration_seconds": 3.08,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s020.svg",
+      "detail": {
+        "summary": "Walk slowly northward along the west boulevard past the Observatory stairs toward the towering glowing lantern crown of the Beacon Spire.",
+        "tier": "standard",
+        "effort": {
+          "minutes": 22,
+          "model": "standard",
+          "why": "Pedestrian-scale avenue track with subtle upward tilt toward a 76 m spire."
+        },
+        "preview": "thumbs/slot-s020.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s020/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1446 to 1519 (74 frames, 3.1 s @ 24 fps).",
+          "Lens 32 to 52 mm; lighting preset in [blue-hour].",
+          "Include placed parts [p001, p013, p014]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Beacon Spire lantern stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s021",
+      "item_id": "s021",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "District Lanterns from Above",
+      "tier": "showcase",
+      "points": 6,
+      "scene": "blender-city",
+      "frame_start": 1520,
+      "frame_end": 1597,
+      "duration_frames": 78,
+      "duration_seconds": 3.25,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s021.svg",
+      "detail": {
+        "summary": "A slow high crane rising away from the six-tower block as every lantern, clock dial, and observatory slit glows like embers across the dark grid.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 35,
+          "model": "heavy",
+          "why": "High altitude pull-back framing all six illuminated landmarks with smooth deceleration."
+        },
+        "preview": "thumbs/slot-s021.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s021/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1520 to 1597 (78 frames, 3.3 s @ 24 fps).",
+          "Lens 28 to 44 mm; lighting preset in [blue-hour].",
+          "Include placed parts [p001, p002, p003, p013, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the district center stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s022",
+      "item_id": "s022",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "Return to Orchard Street at Dusk",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 1598,
+      "frame_end": 1667,
+      "duration_frames": 70,
+      "duration_seconds": 2.92,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s022.svg",
+      "detail": {
+        "summary": "Return quietly to 103 Orchard Street in cool twilight as the brownstone stoop and upper window settle into evening stillness.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Soft return cut establishing continuity between the tower district and the home street."
+        },
+        "preview": "thumbs/slot-s022.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s022/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 1598 to 1667 (70 frames, 2.9 s @ 24 fps).",
+          "Lens 38 to 60 mm; lighting preset in [dusk, blue-hour].",
+          "Include placed parts [a026, a002]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the stoop stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s023",
+      "item_id": "s023",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "Quiet Ironwork at Nightfall",
+      "tier": "starter",
+      "points": 1,
+      "scene": "orchard-street",
+      "frame_start": 1668,
+      "frame_end": 1735,
+      "duration_frames": 68,
+      "duration_seconds": 2.83,
+      "built": false,
+      "builder": null,
+      "arrivedAt": null,
+      "preview": "thumbs/slot-s023.svg",
+      "detail": {
+        "summary": "Drift gently past the Delancey corner bollards toward the shadowed silhouette of the fire-escape balcony against the indigo sky.",
+        "tier": "starter",
+        "effort": {
+          "minutes": 12,
+          "model": "light",
+          "why": "Calm evening close-medium study before the final closing wide."
+        },
+        "preview": "thumbs/slot-s023.svg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s023/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: orchard-street; exact frames 1668 to 1735 (68 frames, 2.8 s @ 24 fps).",
+          "Lens 40 to 68 mm; lighting preset in [blue-hour].",
+          "Include placed parts [a003, a001]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the fire-escape balcony stays inside frame."
+        ]
+      },
+      "shot": null,
+      "stats": null
+    },
+    {
+      "id": "s024",
+      "item_id": "s024",
+      "act": "Act IV · Blue Hour & Closing",
+      "title": "Closing Wide in Blue Hour",
+      "tier": "showcase",
+      "points": 6,
+      "scene": "blender-city",
+      "frame_start": 1736,
+      "frame_end": 1823,
+      "duration_frames": 88,
+      "duration_seconds": 3.67,
+      "built": true,
+      "builder": "~film-seed",
+      "arrivedAt": "2026-12-02T11:40:00Z",
+      "preview": "shots/stills/s024.jpg",
+      "detail": {
+        "summary": "A serene final pull-back over the quiet blue-hour skyline as all six Blender towers stand lit against the evening horizon, holding stillness before credits.",
+        "tier": "showcase",
+        "effort": {
+          "minutes": 35,
+          "model": "heavy",
+          "why": "Concludes the film with unhurried framing and balanced negative space over the illuminated district."
+        },
+        "preview": "shots/stills/s024.jpg",
+        "needs": [
+          "Single UTF-8 JSON file at shots/s024/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+          "Scene: blender-city; exact frames 1736 to 1823 (88 frames, 3.7 s @ 24 fps).",
+          "Lens 30 to 46 mm; lighting preset in [blue-hour].",
+          "Include placed parts [p001, p002, p003, p013, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+          "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+          "Composition rule: the Beacon Spire stays inside frame; the Spiral Belfry stays inside frame."
+        ]
+      },
+      "shot": {
+        "shotUrl": "shots/s024/shot.json",
+        "title": "Closing Wide in Blue Hour",
+        "note": "Serene pull-back over the illuminated blue-hour skyline as all six towers stand quiet against dusk.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 1736,
+        "frame_end": 1823,
+        "duration_frames": 88,
+        "duration_seconds": 3.67,
+        "lens_mm": 34,
+        "lighting_preset": "blue-hour",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 5,
+        "travel_m": 21.19,
+        "peak_speed_m_s": 7.11,
+        "peak_accel_m_s2": 8.78,
+        "peak_ang_speed_deg_s": 0.73,
+        "peak_ang_accel_deg_s2": 1,
+        "bytes": 1341
+      }
+    }
+  ]
+}

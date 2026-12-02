@@ -1,0 +1,84 @@
+{
+  "shot_id": "s004",
+  "title": "Shadows Under the Fire Escape",
+  "note": "Quiet upward-glancing sidewalk drift beneath the cast-iron fire-escape balcony and brick relief.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 246,
+  "frame_end": 329,
+  "lens_mm": 42,
+  "lighting_preset": "afternoon",
+  "placed_parts": [
+    "a003",
+    "a002",
+    "a001"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 246,
+      "position": [
+        10.8,
+        1.7,
+        7.6
+      ],
+      "rotation_deg": [
+        20.23,
+        -26.4,
+        0
+      ]
+    },
+    {
+      "frame": 267,
+      "position": [
+        11.799,
+        1.787,
+        7.513
+      ],
+      "rotation_deg": [
+        21.05,
+        -20.23,
+        0
+      ]
+    },
+    {
+      "frame": 288,
+      "position": [
+        13.1,
+        1.9,
+        7.4
+      ],
+      "rotation_deg": [
+        21.85,
+        -11.15,
+        0
+      ]
+    },
+    {
+      "frame": 308,
+      "position": [
+        14.401,
+        2.013,
+        7.287
+      ],
+      "rotation_deg": [
+        22.15,
+        -1.14,
+        0
+      ]
+    },
+    {
+      "frame": 329,
+      "position": [
+        15.4,
+        2.1,
+        7.2
+      ],
+      "rotation_deg": [
+        21.95,
+        6.86,
+        0
+      ]
+    }
+  ]
+}

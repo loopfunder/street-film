@@ -1,0 +1,83 @@
+{
+  "item_id": "s013",
+  "title": "Skyline Approach at Golden Hour",
+  "act": "Act III · The City at Dusk",
+  "brief": "Act III · The City at Dusk — Skyline Approach at Golden Hour. A stately, unhurried glide across the harbor apron as the six Blender towers emerge together in low golden light, copper domes catching the last warmth.\n\nSubmit shots/s013/shot.json covering frames 896 to 991 (96 frames at 24 fps) in scene \"blender-city\" using lighting in [golden-hour, dusk] and lens 30 to 48 mm. Reference placed parts [p001, p002, p003, p013, p014, p015] and keep the Beacon Spire crown stays inside frame; the Spiral Belfry stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s013/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S013 (Skyline Approach at Golden Hour) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 896..991 at 24 fps, valid scene 'blender-city' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the Beacon Spire crown stays inside frame; the Spiral Belfry stays inside frame) hold on every frame.",
+  "slot_path": "shots/s013/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "tier": "showcase",
+    "act": "Act III · The City at Dusk",
+    "scene": "blender-city",
+    "frame_start": 896,
+    "frame_end": 991,
+    "duration_frames": 96,
+    "min_frames": 96,
+    "max_frames": 96,
+    "lens_range_mm": [
+      30,
+      48
+    ],
+    "allowed_lighting": [
+      "golden-hour",
+      "dusk"
+    ],
+    "required_parts": [
+      "p001",
+      "p002",
+      "p003",
+      "p013",
+      "p014",
+      "p015"
+    ],
+    "motion": {
+      "min_travel_m": 4,
+      "max_speed_m_s": 16,
+      "max_accel_m_s2": 10,
+      "max_ang_speed_deg_s": 18,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the Beacon Spire crown",
+        "target": [
+          -231,
+          58,
+          -189
+        ],
+        "min_margin": 0.06
+      },
+      {
+        "label": "the Spiral Belfry",
+        "target": [
+          -147,
+          38,
+          -147
+        ],
+        "min_margin": 0.06
+      }
+    ]
+  },
+  "detail": {
+    "summary": "A stately, unhurried glide across the harbor apron as the six Blender towers emerge together in low golden light, copper domes catching the last warmth.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 35,
+      "model": "heavy",
+      "why": "Choreographs a sweeping city-scale arc keeping the full six-tower silhouette composed and steady."
+    },
+    "preview": "shots/stills/s013.jpg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s013/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: blender-city; exact frames 896 to 991 (96 frames, 4.0 s @ 24 fps).",
+      "Lens 30 to 48 mm; lighting preset in [golden-hour, dusk].",
+      "Include placed parts [p001, p002, p003, p013, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the Beacon Spire crown stays inside frame; the Spiral Belfry stays inside frame."
+    ]
+  }
+}

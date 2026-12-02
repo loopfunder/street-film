@@ -1,0 +1,87 @@
+{
+  "shot_id": "s015",
+  "title": "Avenue Beneath the Spire and Clock",
+  "note": "Quiet twilight glide approaching the glowing Meridian clock dials and Beacon Spire crown.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 1068,
+  "frame_end": 1159,
+  "lens_mm": 32,
+  "lighting_preset": "dusk",
+  "placed_parts": [
+    "p001",
+    "p002",
+    "p003",
+    "p013",
+    "p014",
+    "p015"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 1068,
+      "position": [
+        -124,
+        14,
+        -78
+      ],
+      "rotation_deg": [
+        8.98,
+        37.12,
+        0
+      ]
+    },
+    {
+      "frame": 1091,
+      "position": [
+        -127.475,
+        14.76,
+        -81.475
+      ],
+      "rotation_deg": [
+        9.25,
+        36.9,
+        0
+      ]
+    },
+    {
+      "frame": 1114,
+      "position": [
+        -132,
+        15.75,
+        -86
+      ],
+      "rotation_deg": [
+        9.62,
+        36.6,
+        0
+      ]
+    },
+    {
+      "frame": 1136,
+      "position": [
+        -136.525,
+        16.74,
+        -90.525
+      ],
+      "rotation_deg": [
+        10.03,
+        36.27,
+        0
+      ]
+    },
+    {
+      "frame": 1159,
+      "position": [
+        -140,
+        17.5,
+        -94
+      ],
+      "rotation_deg": [
+        10.38,
+        35.99,
+        0
+      ]
+    }
+  ]
+}

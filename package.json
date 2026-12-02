@@ -1,0 +1,19 @@
+{
+  "name": "street-film",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Orchard Street to the Towers: a crowd-made short film built shot by shot from deterministic camera scripts and rendered in Blender Cycles.",
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs' 'tools/desk-check/test/*.test.mjs'",
+    "check": "node tools/desk-check/local.mjs",
+    "items": "node tools/desk-check/make-items.mjs",
+    "registry": "node tools/registry/build-shots-index.mjs --local",
+    "verify-phase2": "node tools/phase2/verify-frames.mjs",
+    "serve": "python3 -m http.server 8080"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "license": "Apache-2.0"
+}

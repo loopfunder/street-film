@@ -1,0 +1,68 @@
+{
+  "item_id": "s005",
+  "title": "Delancey Corner Bollards",
+  "act": "Act I · Dawn on Orchard Street",
+  "brief": "Act I · Dawn on Orchard Street — Delancey Corner Bollards. A knee-high slow push toward the matched pair of fluted cast-iron kerb bollards at the Delancey Street apron, letting the granite sidewalk texture fill the foreground.\n\nSubmit shots/s005/shot.json covering frames 330 to 393 (64 frames at 24 fps) in scene \"orchard-street\" using lighting in [morning] and lens 40 to 70 mm. Reference placed parts [a001] and keep the corner bollards stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s005/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S005 (Delancey Corner Bollards) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 330..393 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the corner bollards stays inside frame) hold on every frame.",
+  "slot_path": "shots/s005/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "tier": "starter",
+    "act": "Act I · Dawn on Orchard Street",
+    "scene": "orchard-street",
+    "frame_start": 330,
+    "frame_end": 393,
+    "duration_frames": 64,
+    "min_frames": 64,
+    "max_frames": 64,
+    "lens_range_mm": [
+      40,
+      70
+    ],
+    "allowed_lighting": [
+      "morning"
+    ],
+    "required_parts": [
+      "a001"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the corner bollards",
+        "target": [
+          19.1,
+          0.58,
+          2.96
+        ],
+        "min_margin": 0.12
+      }
+    ]
+  },
+  "detail": {
+    "summary": "A knee-high slow push toward the matched pair of fluted cast-iron kerb bollards at the Delancey Street apron, letting the granite sidewalk texture fill the foreground.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Short focal-length push at pedestrian scale around a compact corner subject."
+    },
+    "preview": "thumbs/slot-s005.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s005/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 330 to 393 (64 frames, 2.7 s @ 24 fps).",
+      "Lens 40 to 70 mm; lighting preset in [morning].",
+      "Include placed parts [a001]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the corner bollards stays inside frame."
+    ]
+  }
+}

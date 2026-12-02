@@ -1,0 +1,70 @@
+{
+  "item_id": "s020",
+  "title": "West Avenue Nocturne",
+  "act": "Act IV · Blue Hour & Closing",
+  "brief": "Act IV · Blue Hour & Closing — West Avenue Nocturne. Walk slowly northward along the west boulevard past the Observatory stairs toward the towering glowing lantern crown of the Beacon Spire.\n\nSubmit shots/s020/shot.json covering frames 1446 to 1519 (74 frames at 24 fps) in scene \"blender-city\" using lighting in [blue-hour] and lens 32 to 52 mm. Reference placed parts [p001, p013, p014] and keep the Beacon Spire lantern stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s020/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S020 (West Avenue Nocturne) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 1446..1519 at 24 fps, valid scene 'blender-city' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the Beacon Spire lantern stays inside frame) hold on every frame.",
+  "slot_path": "shots/s020/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "tier": "standard",
+    "act": "Act IV · Blue Hour & Closing",
+    "scene": "blender-city",
+    "frame_start": 1446,
+    "frame_end": 1519,
+    "duration_frames": 74,
+    "min_frames": 74,
+    "max_frames": 74,
+    "lens_range_mm": [
+      32,
+      52
+    ],
+    "allowed_lighting": [
+      "blue-hour"
+    ],
+    "required_parts": [
+      "p001",
+      "p013",
+      "p014"
+    ],
+    "motion": {
+      "min_travel_m": 4,
+      "max_speed_m_s": 16,
+      "max_accel_m_s2": 10,
+      "max_ang_speed_deg_s": 18,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the Beacon Spire lantern",
+        "target": [
+          -231,
+          62,
+          -189
+        ],
+        "min_margin": 0.08
+      }
+    ]
+  },
+  "detail": {
+    "summary": "Walk slowly northward along the west boulevard past the Observatory stairs toward the towering glowing lantern crown of the Beacon Spire.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 22,
+      "model": "standard",
+      "why": "Pedestrian-scale avenue track with subtle upward tilt toward a 76 m spire."
+    },
+    "preview": "thumbs/slot-s020.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s020/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: blender-city; exact frames 1446 to 1519 (74 frames, 3.1 s @ 24 fps).",
+      "Lens 32 to 52 mm; lighting preset in [blue-hour].",
+      "Include placed parts [p001, p013, p014]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the Beacon Spire lantern stays inside frame."
+    ]
+  }
+}

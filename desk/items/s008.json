@@ -1,0 +1,68 @@
+{
+  "item_id": "s008",
+  "title": "Steps in Afternoon Sun",
+  "act": "Act II · Street Details",
+  "brief": "Act II · Street Details — Steps in Afternoon Sun. A quiet descending angle from the stoop landing back down to the sidewalk slab as warm afternoon shadows lengthen across the sandstone treads.\n\nSubmit shots/s008/shot.json covering frames 528 to 599 (72 frames at 24 fps) in scene \"orchard-street\" using lighting in [afternoon] and lens 35 to 60 mm. Reference placed parts [a026] and keep the stoop stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s008/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S008 (Steps in Afternoon Sun) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 528..599 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the stoop stays inside frame) hold on every frame.",
+  "slot_path": "shots/s008/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "tier": "starter",
+    "act": "Act II · Street Details",
+    "scene": "orchard-street",
+    "frame_start": 528,
+    "frame_end": 599,
+    "duration_frames": 72,
+    "min_frames": 72,
+    "max_frames": 72,
+    "lens_range_mm": [
+      35,
+      60
+    ],
+    "allowed_lighting": [
+      "afternoon"
+    ],
+    "required_parts": [
+      "a026"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the stoop",
+        "target": [
+          1.85,
+          1.05,
+          0.92
+        ],
+        "min_margin": 0.1
+      }
+    ]
+  },
+  "detail": {
+    "summary": "A quiet descending angle from the stoop landing back down to the sidewalk slab as warm afternoon shadows lengthen across the sandstone treads.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Controlled diagonal move keeping the entry stoop anchored in the lower third."
+    },
+    "preview": "thumbs/slot-s008.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s008/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 528 to 599 (72 frames, 3.0 s @ 24 fps).",
+      "Lens 35 to 60 mm; lighting preset in [afternoon].",
+      "Include placed parts [a026]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the stoop stays inside frame."
+    ]
+  }
+}

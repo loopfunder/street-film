@@ -1,0 +1,80 @@
+{
+  "item_id": "s015",
+  "title": "Avenue Beneath the Spire and Clock",
+  "act": "Act III · The City at Dusk",
+  "brief": "Act III · The City at Dusk — Avenue Beneath the Spire and Clock. Move quietly along the central boulevard at dusk as the Beacon Spire crown lantern and Meridian Clock Tower dials warm into amber glow against deep twilight.\n\nSubmit shots/s015/shot.json covering frames 1068 to 1159 (92 frames at 24 fps) in scene \"blender-city\" using lighting in [dusk] and lens 28 to 45 mm. Reference placed parts [p001, p002, p014, p015] and keep the Meridian Clock dials stays inside frame; the Beacon Spire shaft stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s015/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S015 (Avenue Beneath the Spire and Clock) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 1068..1159 at 24 fps, valid scene 'blender-city' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the Meridian Clock dials stays inside frame; the Beacon Spire shaft stays inside frame) hold on every frame.",
+  "slot_path": "shots/s015/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 6,
+  "depends_on": [],
+  "spec": {
+    "tier": "showcase",
+    "act": "Act III · The City at Dusk",
+    "scene": "blender-city",
+    "frame_start": 1068,
+    "frame_end": 1159,
+    "duration_frames": 92,
+    "min_frames": 92,
+    "max_frames": 92,
+    "lens_range_mm": [
+      28,
+      45
+    ],
+    "allowed_lighting": [
+      "dusk"
+    ],
+    "required_parts": [
+      "p001",
+      "p002",
+      "p014",
+      "p015"
+    ],
+    "motion": {
+      "min_travel_m": 4,
+      "max_speed_m_s": 16,
+      "max_accel_m_s2": 10,
+      "max_ang_speed_deg_s": 18,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the Meridian Clock dials",
+        "target": [
+          -189,
+          39,
+          -189
+        ],
+        "min_margin": 0.08
+      },
+      {
+        "label": "the Beacon Spire shaft",
+        "target": [
+          -231,
+          44,
+          -189
+        ],
+        "min_margin": 0.05
+      }
+    ]
+  },
+  "detail": {
+    "summary": "Move quietly along the central boulevard at dusk as the Beacon Spire crown lantern and Meridian Clock Tower dials warm into amber glow against deep twilight.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 35,
+      "model": "heavy",
+      "why": "Threading the avenue corridor while tilting smoothly up toward two tall landmarks requires exact clearance."
+    },
+    "preview": "shots/stills/s015.jpg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s015/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: blender-city; exact frames 1068 to 1159 (92 frames, 3.8 s @ 24 fps).",
+      "Lens 28 to 45 mm; lighting preset in [dusk].",
+      "Include placed parts [p001, p002, p014, p015]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the Meridian Clock dials stays inside frame; the Beacon Spire shaft stays inside frame."
+    ]
+  }
+}

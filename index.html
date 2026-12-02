@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orchard Street to the Towers — Crowd-Made Short Film</title>
+  <link rel="stylesheet" href="./src/desk-kit.css">
+  <link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">Orchard Street to the Towers</div>
+    <nav class="nav-links">
+      <a href="#screening">Screening room</a>
+      <a href="#storyboard">24-shot storyboard</a>
+      <a href="#credits">Credits roll</a>
+      <a href="./CONTRIBUTING.md">Direct a shot</a>
+      <a href="./docs/FORMAT.md">Shot format</a>
+      <a href="./PHASE2.md">Phase 2 design</a>
+    </nav>
+  </header>
+
+  <section id="screening" class="screening">
+    <div class="screening-head">
+      <p class="eyebrow">Crowd-Made Short Film · 76 Seconds · 24 Shots</p>
+      <h1>Orchard Street to the Towers</h1>
+      <p class="lede">
+        From quiet dawn on 103 Orchard Street through afternoon masonry details to the Blender city
+        skyline at dusk and blue hour. Each shot is submitted as plain camera JSON and rendered in Blender Cycles.
+      </p>
+      <div id="film-stats" class="stats-pill">Loading storyboard...</div>
+    </div>
+
+    <div class="player-shell">
+      <video id="film-video" controls preload="metadata" poster="./shots/stills/s001.jpg">
+        <source src="./release/street-film-v0.mp4" type="video/mp4">
+      </video>
+      <div class="live-strip">
+        <label><input id="live-toggle" type="checkbox"> Live desk activity</label>
+        <label><input id="presence-toggle" type="checkbox"> Share live presence</label>
+        <span id="live-status">Live desk feed paused</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="storyboard" class="section">
+    <div class="section-head">
+      <h2>Four-act storyboard</h2>
+      <label>
+        Filter:
+        <select id="shot-filter">
+          <option value="all">All 24 shots</option>
+          <option value="built">Accepted seed shots</option>
+          <option value="open">Open shot tickets</option>
+          <option value="orchard-street">Orchard Street</option>
+          <option value="blender-city">Blender City</option>
+        </select>
+      </label>
+    </div>
+    <div id="storyboard-grid" class="storyboard-grid"></div>
+  </section>
+
+  <section id="credits" class="section">
+    <h2>Film credits roll</h2>
+    <div class="credits-card">
+      <ul id="credits-list"></ul>
+    </div>
+  </section>
+
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>

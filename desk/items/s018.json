@@ -1,0 +1,70 @@
+{
+  "item_id": "s018",
+  "title": "Clock Dials Over the Cross-Street",
+  "act": "Act III · The City at Dusk",
+  "brief": "Act III · The City at Dusk — Clock Dials Over the Cross-Street. Look across the boulevard from the Conservatory terraces toward the illuminated Roman dial of the Meridian Clock Tower as dusk deepens.\n\nSubmit shots/s018/shot.json covering frames 1304 to 1375 (72 frames at 24 fps) in scene \"blender-city\" using lighting in [dusk, blue-hour] and lens 35 to 60 mm. Reference placed parts [p002, p003] and keep the Meridian Clock dials stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s018/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S018 (Clock Dials Over the Cross-Street) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 1304..1375 at 24 fps, valid scene 'blender-city' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the Meridian Clock dials stays inside frame) hold on every frame.",
+  "slot_path": "shots/s018/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "tier": "standard",
+    "act": "Act III · The City at Dusk",
+    "scene": "blender-city",
+    "frame_start": 1304,
+    "frame_end": 1375,
+    "duration_frames": 72,
+    "min_frames": 72,
+    "max_frames": 72,
+    "lens_range_mm": [
+      35,
+      60
+    ],
+    "allowed_lighting": [
+      "dusk",
+      "blue-hour"
+    ],
+    "required_parts": [
+      "p002",
+      "p003"
+    ],
+    "motion": {
+      "min_travel_m": 4,
+      "max_speed_m_s": 16,
+      "max_accel_m_s2": 10,
+      "max_ang_speed_deg_s": 18,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the Meridian Clock dials",
+        "target": [
+          -189,
+          39,
+          -189
+        ],
+        "min_margin": 0.1
+      }
+    ]
+  },
+  "detail": {
+    "summary": "Look across the boulevard from the Conservatory terraces toward the illuminated Roman dial of the Meridian Clock Tower as dusk deepens.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 22,
+      "model": "standard",
+      "why": "Steady foreground-to-background framing linking two adjacent towers across a 12 m street."
+    },
+    "preview": "thumbs/slot-s018.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s018/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: blender-city; exact frames 1304 to 1375 (72 frames, 3.0 s @ 24 fps).",
+      "Lens 35 to 60 mm; lighting preset in [dusk, blue-hour].",
+      "Include placed parts [p002, p003]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 16 m/s, max accel 10 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the Meridian Clock dials stays inside frame."
+    ]
+  }
+}

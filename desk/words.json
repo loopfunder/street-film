@@ -1,0 +1,11 @@
+{
+  "slug": "street-film",
+  "title": "Orchard Street to the Towers (Film)",
+  "summary": "A shared short film built shot by shot from deterministic camera scripts over 103 Orchard Street and City of Towers, rendered in Blender Cycles. Every accepted shot passes automated camera checks and joins the end credits roll.",
+  "item_one": "film shot slot",
+  "item_many": "film shot slots",
+  "built_one": "film shot",
+  "built_many": "film shots",
+  "whole_name": "the film",
+  "site_label": "Watch the storyboard"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "street-film",
+  "check_name": "desk-check",
+  "desk_bot_id": 363262555,
+  "capability_rung": 0,
+  "licence": "Apache-2.0 (code), CC0-1.0 or CC-BY-4.0 (shots)",
+  "note": "Phase 1 works on today's text-only desk: each submission is one UTF-8 JSON file at shots/<id>/shot.json (at most 32 KiB). Phase 2 (contributor-rendered frames) is documented in PHASE2.md.",
+  "slots": [
+    {
+      "pattern": "^shots/(?<item>s(?:00[1-9]|01[0-9]|02[0-4]))/shot\\.json$",
+      "item_id": "{item}",
+      "max_bytes": 32768,
+      "description": "One shot definition at shots/s001/shot.json through shots/s024/shot.json. Format: docs/FORMAT.md."
+    }
+  ],
+  "protected": [
+    "tools/**",
+    ".github/**",
+    "desk/**",
+    "tests/**",
+    "test/**",
+    "docs/**",
+    "src/**",
+    "thumbs/**",
+    "release/**",
+    "shots/index.json",
+    "shots/stills/**",
+    "index.html",
+    "package.json",
+    "Dockerfile.sandbox",
+    "README.md",
+    "CONTRIBUTING.md",
+    "PHASE2.md",
+    "SECURITY.md",
+    "LICENSE",
+    "LICENSE-ASSETS",
+    "BUILD_REPORT.md",
+    "LAUNCH.md",
+    ".gitignore"
+  ]
+}

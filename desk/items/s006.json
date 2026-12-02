@@ -1,0 +1,69 @@
+{
+  "item_id": "s006",
+  "title": "South Facade Elevation Glide",
+  "act": "Act I · Dawn on Orchard Street",
+  "brief": "Act I · Dawn on Orchard Street — South Facade Elevation Glide. A level eye-height pass across the southern storefront bay connecting the stoop handrails to the upper-floor window rhythm in clear morning light.\n\nSubmit shots/s006/shot.json covering frames 394 to 455 (62 frames at 24 fps) in scene \"orchard-street\" using lighting in [morning] and lens 28 to 45 mm. Reference placed parts [a026, a002] and keep the stoop stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s006/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S006 (South Facade Elevation Glide) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 394..455 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the stoop stays inside frame) hold on every frame.",
+  "slot_path": "shots/s006/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "tier": "starter",
+    "act": "Act I · Dawn on Orchard Street",
+    "scene": "orchard-street",
+    "frame_start": 394,
+    "frame_end": 455,
+    "duration_frames": 62,
+    "min_frames": 62,
+    "max_frames": 62,
+    "lens_range_mm": [
+      28,
+      45
+    ],
+    "allowed_lighting": [
+      "morning"
+    ],
+    "required_parts": [
+      "a026",
+      "a002"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the stoop",
+        "target": [
+          1.85,
+          1.05,
+          0.92
+        ],
+        "min_margin": 0.05
+      }
+    ]
+  },
+  "detail": {
+    "summary": "A level eye-height pass across the southern storefront bay connecting the stoop handrails to the upper-floor window rhythm in clear morning light.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Steady parallel tracking shot along the sidewalk with gentle panning."
+    },
+    "preview": "thumbs/slot-s006.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s006/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 394 to 455 (62 frames, 2.6 s @ 24 fps).",
+      "Lens 28 to 45 mm; lighting preset in [morning].",
+      "Include placed parts [a026, a002]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the stoop stays inside frame."
+    ]
+  }
+}

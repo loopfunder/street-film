@@ -1,0 +1,69 @@
+{
+  "item_id": "s009",
+  "title": "Mid-Facade Brick Rhythm",
+  "act": "Act II · Street Details",
+  "brief": "Act II · Street Details — Mid-Facade Brick Rhythm. A smooth second-storey traverse across the central window bays linking the dressed limestone hood on the west end to the cast-iron balcony on the east.\n\nSubmit shots/s009/shot.json covering frames 600 to 675 (76 frames at 24 fps) in scene \"orchard-street\" using lighting in [afternoon] and lens 32 to 55 mm. Reference placed parts [a002, a003] and keep mid facade center stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s009/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S009 (Mid-Facade Brick Rhythm) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 600..675 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (mid facade center stays inside frame) hold on every frame.",
+  "slot_path": "shots/s009/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 3,
+  "depends_on": [],
+  "spec": {
+    "tier": "standard",
+    "act": "Act II · Street Details",
+    "scene": "orchard-street",
+    "frame_start": 600,
+    "frame_end": 675,
+    "duration_frames": 76,
+    "min_frames": 76,
+    "max_frames": 76,
+    "lens_range_mm": [
+      32,
+      55
+    ],
+    "allowed_lighting": [
+      "afternoon"
+    ],
+    "required_parts": [
+      "a002",
+      "a003"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "mid facade center",
+        "target": [
+          9.5,
+          5.2,
+          0.15
+        ],
+        "min_margin": 0.08
+      }
+    ]
+  },
+  "detail": {
+    "summary": "A smooth second-storey traverse across the central window bays linking the dressed limestone hood on the west end to the cast-iron balcony on the east.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 22,
+      "model": "standard",
+      "why": "Longer elevated tracking path demands smooth speed transitions and clean framing."
+    },
+    "preview": "thumbs/slot-s009.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s009/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 600 to 675 (76 frames, 3.2 s @ 24 fps).",
+      "Lens 32 to 55 mm; lighting preset in [afternoon].",
+      "Include placed parts [a002, a003]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: mid facade center stays inside frame."
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "shot_id": "s001",
+  "title": "Opening Wide at Dawn",
+  "note": "Slow lateral dolly along empty 103 Orchard Street in soft rose-amber dawn light.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 0,
+  "frame_end": 95,
+  "lens_mm": 28,
+  "lighting_preset": "dawn",
+  "placed_parts": [
+    "a026",
+    "a002",
+    "a003",
+    "a001"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 0,
+      "position": [
+        7.8,
+        2.2,
+        20.5
+      ],
+      "rotation_deg": [
+        4.55,
+        -2.85,
+        0
+      ]
+    },
+    {
+      "frame": 24,
+      "position": [
+        8.799,
+        2.265,
+        20.391
+      ],
+      "rotation_deg": [
+        4.58,
+        -1,
+        0
+      ]
+    },
+    {
+      "frame": 48,
+      "position": [
+        10.1,
+        2.35,
+        20.25
+      ],
+      "rotation_deg": [
+        4.61,
+        1.44,
+        0
+      ]
+    },
+    {
+      "frame": 71,
+      "position": [
+        11.401,
+        2.435,
+        20.109
+      ],
+      "rotation_deg": [
+        4.63,
+        3.91,
+        0
+      ]
+    },
+    {
+      "frame": 95,
+      "position": [
+        12.4,
+        2.5,
+        20
+      ],
+      "rotation_deg": [
+        4.64,
+        5.83,
+        0
+      ]
+    }
+  ]
+}

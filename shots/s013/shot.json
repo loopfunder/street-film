@@ -1,0 +1,87 @@
+{
+  "shot_id": "s013",
+  "title": "Skyline Approach at Golden Hour",
+  "note": "Unhurried harbor approach as the six Blender towers catch low amber sunlight over the grid.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 896,
+  "frame_end": 991,
+  "lens_mm": 36,
+  "lighting_preset": "golden-hour",
+  "placed_parts": [
+    "p001",
+    "p002",
+    "p003",
+    "p013",
+    "p014",
+    "p015"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 896,
+      "position": [
+        -76,
+        56,
+        -24
+      ],
+      "rotation_deg": [
+        -8.36,
+        38.37,
+        0
+      ]
+    },
+    {
+      "frame": 920,
+      "position": [
+        -79.475,
+        54.263,
+        -28.344
+      ],
+      "rotation_deg": [
+        -7.94,
+        38.36,
+        0
+      ]
+    },
+    {
+      "frame": 944,
+      "position": [
+        -84,
+        52,
+        -34
+      ],
+      "rotation_deg": [
+        -7.34,
+        38.35,
+        0
+      ]
+    },
+    {
+      "frame": 967,
+      "position": [
+        -88.525,
+        49.738,
+        -39.656
+      ],
+      "rotation_deg": [
+        -6.68,
+        38.33,
+        0
+      ]
+    },
+    {
+      "frame": 991,
+      "position": [
+        -92,
+        48,
+        -44
+      ],
+      "rotation_deg": [
+        -6.14,
+        38.32,
+        0
+      ]
+    }
+  ]
+}

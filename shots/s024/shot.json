@@ -1,0 +1,87 @@
+{
+  "shot_id": "s024",
+  "title": "Closing Wide in Blue Hour",
+  "note": "Serene pull-back over the illuminated blue-hour skyline as all six towers stand quiet against dusk.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 1736,
+  "frame_end": 1823,
+  "lens_mm": 34,
+  "lighting_preset": "blue-hour",
+  "placed_parts": [
+    "p001",
+    "p002",
+    "p003",
+    "p013",
+    "p014",
+    "p015"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 1736,
+      "position": [
+        -90,
+        46,
+        -40
+      ],
+      "rotation_deg": [
+        -5.63,
+        38,
+        0
+      ]
+    },
+    {
+      "frame": 1758,
+      "position": [
+        -87.394,
+        47.52,
+        -36.525
+      ],
+      "rotation_deg": [
+        -6.14,
+        37.97,
+        0
+      ]
+    },
+    {
+      "frame": 1780,
+      "position": [
+        -84,
+        49.5,
+        -32
+      ],
+      "rotation_deg": [
+        -6.78,
+        37.93,
+        0
+      ]
+    },
+    {
+      "frame": 1801,
+      "position": [
+        -80.606,
+        51.48,
+        -27.475
+      ],
+      "rotation_deg": [
+        -7.37,
+        37.9,
+        0
+      ]
+    },
+    {
+      "frame": 1823,
+      "position": [
+        -78,
+        53,
+        -24
+      ],
+      "rotation_deg": [
+        -7.8,
+        37.87,
+        0
+      ]
+    }
+  ]
+}

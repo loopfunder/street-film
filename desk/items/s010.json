@@ -1,0 +1,70 @@
+{
+  "item_id": "s010",
+  "title": "Curbline Looking South",
+  "act": "Act II · Street Details",
+  "brief": "Act II · Street Details — Curbline Looking South. From the Delancey kerb bollards, look back along the entire granite curb and shadowed brick elevation as the afternoon sun drops toward the roofline.\n\nSubmit shots/s010/shot.json covering frames 676 to 743 (68 frames at 24 fps) in scene \"orchard-street\" using lighting in [afternoon, golden-hour] and lens 35 to 60 mm. Reference placed parts [a001, a003] and keep the corner bollards stays inside frame. Tone: quiet and real, with steady motion and zero trailer whip-pans. Verify locally with: node tools/desk-check/local.mjs shots/s010/shot.json\n\nCredit: your handle appears in the film's end credits roll beside shot S010 (Curbline Looking South) and on the storyboard page.",
+  "acceptance": "Automatic Phase 1 shot check: strict JSON <= 32 KiB, exact frame range 676..743 at 24 fps, valid scene 'orchard-street' and lighting preset, all referenced parts exist, camera stays inside volume without clipping obstacles or placed parts, smooth bounded velocity/acceleration, and composition rules (the corner bollards stays inside frame) hold on every frame.",
+  "slot_path": "shots/s010/shot.json",
+  "slot_kind": "file",
+  "check_kind": "auto",
+  "points": 1,
+  "depends_on": [],
+  "spec": {
+    "tier": "starter",
+    "act": "Act II · Street Details",
+    "scene": "orchard-street",
+    "frame_start": 676,
+    "frame_end": 743,
+    "duration_frames": 68,
+    "min_frames": 68,
+    "max_frames": 68,
+    "lens_range_mm": [
+      35,
+      60
+    ],
+    "allowed_lighting": [
+      "afternoon",
+      "golden-hour"
+    ],
+    "required_parts": [
+      "a001",
+      "a003"
+    ],
+    "motion": {
+      "min_travel_m": 0.6,
+      "max_speed_m_s": 2.8,
+      "max_accel_m_s2": 3.2,
+      "max_ang_speed_deg_s": 16,
+      "max_ang_accel_deg_s2": 20
+    },
+    "composition": [
+      {
+        "label": "the corner bollards",
+        "target": [
+          19.1,
+          0.58,
+          2.96
+        ],
+        "min_margin": 0.08
+      }
+    ]
+  },
+  "detail": {
+    "summary": "From the Delancey kerb bollards, look back along the entire granite curb and shadowed brick elevation as the afternoon sun drops toward the roofline.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 12,
+      "model": "light",
+      "why": "Uses perspective depth along the curb with minimal camera rotation."
+    },
+    "preview": "thumbs/slot-s010.svg",
+    "needs": [
+      "Single UTF-8 JSON file at shots/s010/shot.json (<= 32 KiB, Phase 1 text-only desk format).",
+      "Scene: orchard-street; exact frames 676 to 743 (68 frames, 2.8 s @ 24 fps).",
+      "Lens 35 to 60 mm; lighting preset in [afternoon, golden-hour].",
+      "Include placed parts [a001, a003]; keep camera inside scene volume with zero geometry clipping.",
+      "Calm motion: max speed 2.8 m/s, max accel 3.2 m/s^2, |roll| <= 8 deg.",
+      "Composition rule: the corner bollards stays inside frame."
+    ]
+  }
+}

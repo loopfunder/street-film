@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "catalog": "shots",
+  "index": "shots/index.json",
+  "checker": "shot-check.mjs",
+  "stage": "shot-check",
+  "probeFile": "shot.json",
+  "registry": "build-shots-index.mjs",
+  "seedIds": [
+    "s001",
+    "s002",
+    "s004",
+    "s013",
+    "s015",
+    "s024"
+  ],
+  "specs": true,
+  "pages": [
+    "index.html",
+    "src",
+    "shots",
+    "release",
+    "LICENSE",
+    "LICENSE-ASSETS"
+  ]
+}
