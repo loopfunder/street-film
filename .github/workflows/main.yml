@@ -45,9 +45,21 @@ jobs:
               cp "$dir/shot.json" "_site/shots/$id/"
             fi
           done
+          for shotfile in shots/world.jpg shots/world-mobile.jpg shots/replay.webm shots/replay.jpg; do
+            if [ -f "$shotfile" ]; then cp "$shotfile" "_site/$shotfile"; fi
+          done
           if [ -d shots/stills ]; then cp -R shots/stills _site/shots/; fi
           for extra in release thumbs; do
             if [ -d "$extra" ]; then cp -R "$extra" _site/; fi
+          done
+          mkdir -p _site/thumbs
+          for dir in shots/s[0-9][0-9][0-9]; do
+            if [ -f "$dir/shot.json" ]; then
+              id="$(basename "$dir")"
+              if [ -f "thumbs/slot-$id.svg" ] && [ ! -f "_site/thumbs/$id.svg" ]; then
+                cp "thumbs/slot-$id.svg" "_site/thumbs/$id.svg"
+              fi
+            fi
           done
 
       - uses: actions/upload-pages-artifact@v3
