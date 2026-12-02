@@ -1,0 +1,82 @@
+{
+  "shot_id": "s008",
+  "title": "Steps in Afternoon Sun",
+  "note": "Quiet descending diagonal pass across the sandstone entry stoop as warm afternoon light sweeps the treads.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 528,
+  "frame_end": 599,
+  "lens_mm": 45,
+  "lighting_preset": "afternoon",
+  "placed_parts": [
+    "a026"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 528,
+      "position": [
+        4.6,
+        2.35,
+        5.4
+      ],
+      "rotation_deg": [
+        -13.89,
+        31.54,
+        0
+      ]
+    },
+    {
+      "frame": 546,
+      "position": [
+        4.456,
+        2.206,
+        5.528
+      ],
+      "rotation_deg": [
+        -12.32,
+        29.49,
+        0
+      ]
+    },
+    {
+      "frame": 564,
+      "position": [
+        4.14,
+        1.89,
+        5.808
+      ],
+      "rotation_deg": [
+        -8.85,
+        25.1,
+        0
+      ]
+    },
+    {
+      "frame": 581,
+      "position": [
+        3.844,
+        1.594,
+        6.072
+      ],
+      "rotation_deg": [
+        -5.62,
+        21.16,
+        0
+      ]
+    },
+    {
+      "frame": 599,
+      "position": [
+        3.7,
+        1.45,
+        6.2
+      ],
+      "rotation_deg": [
+        -4.09,
+        19.31,
+        0
+      ]
+    }
+  ]
+}
