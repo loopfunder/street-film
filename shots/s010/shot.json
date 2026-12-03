@@ -1,0 +1,57 @@
+{
+  "shot_id": "s010",
+  "title": "Curbline Looking South",
+  "note": "Low sidewalk push-in along the Delancey curbline framing the cast-iron corner bollards in warm golden-hour light.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 676,
+  "frame_end": 743,
+  "lens_mm": 45,
+  "lighting_preset": "golden-hour",
+  "placed_parts": [
+    "a001",
+    "a003"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 676,
+      "position": [
+        17.8,
+        1.35,
+        8.2
+      ],
+      "rotation_deg": [
+        -7.5,
+        -13.5,
+        0
+      ]
+    },
+    {
+      "frame": 709,
+      "position": [
+        18.5,
+        1.25,
+        7.6
+      ],
+      "rotation_deg": [
+        -7.8,
+        -7.2,
+        0
+      ]
+    },
+    {
+      "frame": 743,
+      "position": [
+        19.2,
+        1.15,
+        7.0
+      ],
+      "rotation_deg": [
+        -8.0,
+        1.5,
+        0
+      ]
+    }
+  ]
+}
