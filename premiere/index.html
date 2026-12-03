@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>First cut premiere · Orchard Street to the Towers</title>
+  <link rel="stylesheet" href="../src/desk-kit.css">
+  <link rel="stylesheet" href="../src/style.css">
+  <style>
+    .premiere-wrap { max-width: 1120px; margin: 2rem auto 3.5rem; padding: 0 1.5rem; }
+    .premiere-head { margin-bottom: 1.5rem; }
+    .premiere-head h1 { font-size: clamp(1.9rem, 3.6vw, 2.75rem); margin-bottom: 0.65rem; }
+    .premiere-meta { display: flex; flex-wrap: wrap; gap: 0.75rem 1.4rem; font-size: 0.86rem; color: var(--muted); margin-top: 0.85rem; }
+    .premiere-meta strong { color: var(--ink); font-weight: 600; }
+    .cinema-frame { background: #0a0c10; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; margin-bottom: 2.2rem; }
+    .cinema-frame video { width: 100%; aspect-ratio: 16 / 9; display: block; background: #000; }
+    .cinema-caption { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; padding: 0.75rem 1rem; background: var(--surface); border-top: 1px solid var(--line); font-size: 0.82rem; color: var(--muted); }
+    .cinema-caption a { text-decoration: none; }
+    .cinema-caption a:hover { text-decoration: underline; }
+    .open-band { background: var(--surface); border: 1px solid #594a34; border-radius: 10px; padding: 1.25rem 1.4rem; margin-bottom: 2.4rem; display: flex; justify-content: space-between; align-items: center; gap: 1.25rem; flex-wrap: wrap; }
+    .open-band p { margin: 0.3rem 0 0; color: var(--muted); max-width: 60ch; font-size: 0.92rem; }
+    .open-cta { display: inline-flex; align-items: center; background: var(--accent); color: #12151b; text-decoration: none; font-weight: 600; font-size: 0.9rem; padding: 0.62rem 1.05rem; border-radius: 7px; white-space: nowrap; }
+    .open-cta:hover { background: #e8af6a; }
+    .shots-section { margin-bottom: 2.4rem; }
+    .shots-section h2 { margin-bottom: 0.35rem; }
+    .shots-note { margin: 0 0 1rem; color: var(--muted); font-size: 0.9rem; }
+    .shot-table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; font-size: 0.9rem; }
+    .shot-table th, .shot-table td { text-align: left; padding: 0.72rem 0.95rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .shot-table tr:last-child td { border-bottom: none; }
+    .shot-table th { font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); font-weight: 600; background: #161a22; }
+    .col-id { font-family: ui-monospace, monospace; color: var(--muted); white-space: nowrap; }
+    .col-maker { font-family: ui-monospace, monospace; color: var(--accent); white-space: nowrap; }
+    .col-maker.is-founding { color: var(--muted); }
+    .col-meta { color: var(--muted); font-size: 0.84rem; white-space: nowrap; }
+    .kind-pill { display: inline-block; font-size: 0.7rem; letter-spacing: 0.04em; padding: 0.12rem 0.48rem; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
+    .kind-pill.is-accepted { border-color: #6a563b; color: var(--accent); }
+    .makers-strip { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.85rem; }
+    .maker-chip { background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 0.34rem 0.78rem; font-family: ui-monospace, monospace; font-size: 0.82rem; color: var(--ink); }
+    .maker-chip span { color: var(--muted); font-family: ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; margin-left: 0.35rem; font-size: 0.78rem; }
+    @media (max-width: 720px) {
+      .col-hide-sm { display: none; }
+      .shot-table th, .shot-table td { padding: 0.6rem 0.65rem; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><a href="../" style="color: inherit; text-decoration: none;">Orchard Street to the Towers</a></div>
+    <nav class="nav-links">
+      <a href="../premiere/" style="color: var(--ink);">Premiere</a>
+      <a href="../#storyboard">24-shot storyboard</a>
+      <a href="../#credits">Credits</a>
+      <a href="https://loopfunder.com/help-build/street-film">Help build</a>
+    </nav>
+  </header>
+
+  <main class="premiere-wrap">
+    <section class="premiere-head">
+      <p class="eyebrow">First cut · 1920x1080 Blender Cycles</p>
+      <h1>Orchard Street to the Towers</h1>
+      <p class="lede">
+        Fourteen shots from dawn on 103 Orchard Street to blue hour above City of Towers, assembled from every
+        accepted camera script on the desk alongside the six founding shots. Quiet pacing, no filler, every shot
+        credited to the person who wrote its camera path.
+      </p>
+      <div class="premiere-meta">
+        <span><strong>8</strong> accepted shots from the desk</span>
+        <span><strong>6</strong> founding shots</span>
+        <span><strong>10</strong> shots still open</span>
+        <span><strong>24 fps</strong> · H.264 · Cycles</span>
+      </div>
+    </section>
+
+    <section class="cinema-frame" aria-label="First cut screening">
+      <video controls preload="metadata" playsinline poster="../release/poster.jpg">
+        <source src="../release/street-film-v1.mp4" type="video/mp4">
+      </video>
+      <div class="cinema-caption">
+        <span>Current cut · 14 of 24 storyboard shots with title card and closing credits roll</span>
+        <span>
+          <a href="../release/street-film-v1.mp4">Download MP4</a>
+          ·
+          <a href="../release/poster.jpg">Poster frame</a>
+          ·
+          <a href="../">Full storyboard</a>
+        </span>
+      </div>
+    </section>
+
+    <section class="open-band">
+      <div>
+        <h2>Ten shots are still open</h2>
+        <p>
+          Claim an open shot on the desk, write a deterministic camera path through Orchard Street or the tower
+          district, and your shot joins the next cut with your name in the closing credits roll.
+        </p>
+      </div>
+      <a class="open-cta" href="https://loopfunder.com/help-build/street-film">Claim an open shot on Help build</a>
+    </section>
+
+    <section class="shots-section">
+      <h2>Makers in this cut</h2>
+      <p class="shots-note">Desk credits for the eight accepted shots in order of contribution count.</p>
+      <div class="makers-strip">
+        <span class="maker-chip">~neon-ground-b2 <span>3 shots</span></span>
+        <span class="maker-chip">~sol-seed-c <span>3 shots</span></span>
+        <span class="maker-chip">~orchard-mason <span>1 shot</span></span>
+        <span class="maker-chip">~street-craft <span>1 shot</span></span>
+      </div>
+    </section>
+
+    <section class="shots-section">
+      <h2>Shots in storyboard order</h2>
+      <p class="shots-note">Every shot rendered in this cut, named and credited exactly as it stands on the desk.</p>
+      <table class="shot-table">
+        <thead>
+          <tr>
+            <th>Shot</th>
+            <th>Title</th>
+            <th class="col-hide-sm">Location</th>
+            <th class="col-hide-sm">Light</th>
+            <th class="col-hide-sm">Length</th>
+            <th>Source</th>
+            <th>Maker</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="col-id">S001</td>
+            <td>Opening Wide at Dawn</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">dawn</td>
+            <td class="col-meta col-hide-sm">4.0s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+          <tr>
+            <td class="col-id">S002</td>
+            <td>First Light on the Stoop</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">morning</td>
+            <td class="col-meta col-hide-sm">3.3s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+          <tr>
+            <td class="col-id">S003</td>
+            <td>Dressed Stone Window Reveal</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">morning</td>
+            <td class="col-meta col-hide-sm">3.0s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~orchard-mason</td>
+          </tr>
+          <tr>
+            <td class="col-id">S004</td>
+            <td>Shadows Under the Fire Escape</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">afternoon</td>
+            <td class="col-meta col-hide-sm">3.5s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+          <tr>
+            <td class="col-id">S005</td>
+            <td>Delancey Corner Bollards</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">morning</td>
+            <td class="col-meta col-hide-sm">2.7s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~street-craft</td>
+          </tr>
+          <tr>
+            <td class="col-id">S006</td>
+            <td>South Facade Elevation Glide</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">morning</td>
+            <td class="col-meta col-hide-sm">2.6s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~neon-ground-b2</td>
+          </tr>
+          <tr>
+            <td class="col-id">S007</td>
+            <td>Wrought-Iron Baluster Study</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">afternoon</td>
+            <td class="col-meta col-hide-sm">3.0s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~neon-ground-b2</td>
+          </tr>
+          <tr>
+            <td class="col-id">S010</td>
+            <td>Curbline Looking South</td>
+            <td class="col-meta col-hide-sm">103 Orchard Street</td>
+            <td class="col-meta col-hide-sm">golden-hour</td>
+            <td class="col-meta col-hide-sm">2.8s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~neon-ground-b2</td>
+          </tr>
+          <tr>
+            <td class="col-id">S013</td>
+            <td>Skyline Approach at Golden Hour</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">golden-hour</td>
+            <td class="col-meta col-hide-sm">4.0s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+          <tr>
+            <td class="col-id">S015</td>
+            <td>Avenue Beneath the Spire and Clock</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">dusk</td>
+            <td class="col-meta col-hide-sm">3.8s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+          <tr>
+            <td class="col-id">S017</td>
+            <td>Where the Bells Gather</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">dusk</td>
+            <td class="col-meta col-hide-sm">3.0s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~sol-seed-c</td>
+          </tr>
+          <tr>
+            <td class="col-id">S018</td>
+            <td>The Long Way to the Dial</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">blue-hour</td>
+            <td class="col-meta col-hide-sm">3.0s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~sol-seed-c</td>
+          </tr>
+          <tr>
+            <td class="col-id">S021</td>
+            <td>Six Lights Before Night</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">blue-hour</td>
+            <td class="col-meta col-hide-sm">3.3s</td>
+            <td><span class="kind-pill is-accepted">accepted</span></td>
+            <td class="col-maker">~sol-seed-c</td>
+          </tr>
+          <tr>
+            <td class="col-id">S024</td>
+            <td>Closing Wide in Blue Hour</td>
+            <td class="col-meta col-hide-sm">City of Towers</td>
+            <td class="col-meta col-hide-sm">blue-hour</td>
+            <td class="col-meta col-hide-sm">3.7s</td>
+            <td><span class="kind-pill">founding</span></td>
+            <td class="col-maker is-founding">~film-seed</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+</body>
+</html>
