@@ -1,0 +1,48 @@
+{
+  "shot_id": "s018",
+  "title": "The Long Way to the Dial",
+  "note": "A lateral crossing draws the two Meridian dials nearer while the darker tower behind them slips left into blue hour.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 1304,
+  "frame_end": 1375,
+  "lens_mm": 48,
+  "lighting_preset": "blue-hour",
+  "placed_parts": [
+    "p001",
+    "p002",
+    "p003",
+    "p013",
+    "p014",
+    "p015"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 1304,
+      "position": [
+        -137,
+        31,
+        -163.5
+      ],
+      "rotation_deg": [
+        6.403,
+        64.826,
+        0
+      ]
+    },
+    {
+      "frame": 1375,
+      "position": [
+        -154.5,
+        33,
+        -163.5
+      ],
+      "rotation_deg": [
+        5.978,
+        54.13,
+        0
+      ]
+    }
+  ]
+}
