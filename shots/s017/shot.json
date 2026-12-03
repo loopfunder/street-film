@@ -1,0 +1,17 @@
+{
+  "shot_id": "s017",
+  "title": "Where the Bells Gather",
+  "note": "The camera rises past the helical ribs, letting the bronze bells settle into view between two dusk arches.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 1232,
+  "frame_end": 1303,
+  "lens_mm": 55,
+  "lighting_preset": "dusk",
+  "placed_parts": ["p001", "p002", "p003", "p013", "p014", "p015"],
+  "camera_keyframes": [
+    { "frame": 1232, "position": [-112, 38, -115], "rotation_deg": [15.102, 47.526, 0] },
+    { "frame": 1303, "position": [-116, 46, -113], "rotation_deg": [6.115, 42.397, 0] }
+  ]
+}
