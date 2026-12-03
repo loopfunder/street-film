@@ -1,0 +1,56 @@
+{
+  "shot_id": "s007",
+  "title": "Wrought-Iron Baluster Study",
+  "note": "Measured afternoon lateral glide studying the cast-iron fire-escape balusters and brick lintel shadows along the upper facade.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 456,
+  "frame_end": 527,
+  "lens_mm": 55,
+  "lighting_preset": "afternoon",
+  "placed_parts": [
+    "a003"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 456,
+      "position": [
+        13.5,
+        4.3,
+        6.8
+      ],
+      "rotation_deg": [
+        2.0,
+        -8.0,
+        0
+      ]
+    },
+    {
+      "frame": 491,
+      "position": [
+        14.4,
+        4.45,
+        6.6
+      ],
+      "rotation_deg": [
+        0.8,
+        -1.0,
+        0
+      ]
+    },
+    {
+      "frame": 527,
+      "position": [
+        15.3,
+        4.6,
+        6.8
+      ],
+      "rotation_deg": [
+        -0.5,
+        6.0,
+        0
+      ]
+    }
+  ]
+}
