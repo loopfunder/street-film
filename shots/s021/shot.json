@@ -1,0 +1,48 @@
+{
+  "shot_id": "s021",
+  "title": "Six Lights Before Night",
+  "note": "A high crane retreats along the district diagonal, leaving space between the belfry and conservatory as six illuminated landmarks settle into the blue grid.",
+  "licence": "CC-BY-4.0",
+  "scene": "blender-city",
+  "fps": 24,
+  "frame_start": 1520,
+  "frame_end": 1597,
+  "lens_mm": 28,
+  "lighting_preset": "blue-hour",
+  "placed_parts": [
+    "p001",
+    "p002",
+    "p003",
+    "p013",
+    "p014",
+    "p015"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 1520,
+      "position": [
+        -337.169,
+        117,
+        -62.3121
+      ],
+      "rotation_deg": [
+        -25.5488,
+        -54.5,
+        0
+      ]
+    },
+    {
+      "frame": 1597,
+      "position": [
+        -345.3102,
+        129,
+        -56.505
+      ],
+      "rotation_deg": [
+        -27.2768,
+        -54.5,
+        0
+      ]
+    }
+  ]
+}
