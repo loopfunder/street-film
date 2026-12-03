@@ -11,8 +11,8 @@ const liveToggle = document.getElementById('live-toggle');
 const presenceToggle = document.getElementById('presence-toggle');
 const liveStatusEl = document.getElementById('live-status');
 
-let indexData = null;
 let liveMap = new Map();
+const cards = new Map();
 
 function el(tag, className, text) {
   const node = document.createElement(tag);
@@ -21,16 +21,11 @@ function el(tag, className, text) {
   return node;
 }
 
-function renderGrid() {
-  if (!indexData) return;
-  const f = filterEl.value;
-  gridEl.replaceChildren();
-  for (const item of indexData.items) {
-    if (f === 'built' && !item.built) continue;
-    if (f === 'open' && item.built) continue;
-    if ((f === 'orchard-street' || f === 'blender-city') && item.scene !== f) continue;
-
+function renderGrid(items) {
+  for (const item of items) {
     const card = el('article', `shot-card ${item.built ? 'is-built' : 'is-open'}`);
+    card.id = item.id;
+    card.tabIndex = -1;
     const img = document.createElement('img');
     img.className = 'shot-thumb';
     img.src = item.preview;
@@ -49,12 +44,9 @@ function renderGrid() {
     body.appendChild(el('p', 'shot-desc', item.shot?.note ?? item.detail.summary));
 
     const foot = el('div', 'shot-footer');
-    if (item.built) {
-      foot.appendChild(el('span', '', `${item.builder} · ${item.stats.lens_mm}mm · ${item.stats.lighting_preset}`));
-    } else {
-      const liveRow = liveMap.get(item.id);
-      const statusText = liveRow ? slotLabel(liveRow) : `${item.detail.effort.model} effort · ${item.scene}`;
-      foot.appendChild(el('span', '', statusText));
+    const status = el('span', '', item.built ? `${item.builder} · ${item.stats.lens_mm}mm · ${item.stats.lighting_preset}` : '');
+    foot.appendChild(status);
+    if (!item.built) {
       const a = document.createElement('a');
       a.className = 'claim-link';
       a.href = claimUrl(item.id);
@@ -66,12 +58,46 @@ function renderGrid() {
     body.appendChild(foot);
     card.appendChild(body);
     gridEl.appendChild(card);
+    cards.set(item.id, { card, item, status });
   }
 }
 
-function renderCredits() {
+function applyFilter() {
+  const filter = filterEl.value;
+  for (const { card, item } of cards.values()) {
+    const visible = filter === 'all' || filter === item.scene
+      || (filter === 'built' && item.built) || (filter === 'open' && !item.built);
+    card.hidden = !visible;
+  }
+}
+
+function shotFromHash() {
+  return cards.get(location.hash.slice(1));
+}
+
+function navigateToShot() {
+  const target = shotFromHash();
+  if (!target) return;
+  if (target.card.hidden) {
+    filterEl.value = 'all';
+    applyFilter();
+  }
+  target.card.focus({ preventScroll: true });
+  target.card.scrollIntoView();
+}
+
+function updateActivityLabels() {
+  for (const { item, status } of cards.values()) {
+    if (item.built) continue;
+    const liveRow = liveMap.get(item.id);
+    const label = liveRow ? slotLabel(liveRow) : `${item.detail.effort.model} effort · ${item.scene}`;
+    if (status.textContent !== label) status.textContent = label;
+  }
+}
+
+function renderCredits(credits) {
   creditsEl.replaceChildren();
-  for (const row of indexData.credits ?? []) {
+  for (const row of credits) {
     const li = document.createElement('li');
     li.append(
       el('strong', '', `${row.shot_id.toUpperCase()} · ${row.title}`),
@@ -81,7 +107,15 @@ function renderCredits() {
   }
 }
 
-filterEl.addEventListener('change', renderGrid);
+filterEl.addEventListener('change', () => {
+  applyFilter();
+  if (shotFromHash()?.card.hidden) {
+    const url = new URL(location.href);
+    url.hash = '';
+    history.replaceState(history.state, '', url);
+  }
+});
+window.addEventListener('hashchange', navigateToShot);
 
 const activity = watchActivity({
   onUpdate(state) {
@@ -90,7 +124,7 @@ const activity = watchActivity({
     liveStatusEl.textContent = latest
       ? `Live · ${latest.item_id.toUpperCase()} ${latest.kind} (${relativeTime(latest.at)})`
       : 'Live · connected to desk';
-    renderGrid();
+    updateActivityLabels();
   },
   onOffline() {
     liveStatusEl.textContent = 'Live feed unavailable offline';
@@ -110,10 +144,15 @@ presenceToggle.addEventListener('change', () => presence.enable(presenceToggle.c
 
 async function init() {
   const res = await fetch('./shots/index.json');
-  indexData = await res.json();
-  statsEl.textContent = `${indexData.counts.built} accepted shots rendered in v0 · ${indexData.counts.open} open tickets · ${indexData.total_storyboard_seconds}s full storyboard @ ${indexData.fps} fps`;
-  renderGrid();
-  renderCredits();
+  const indexData = await res.json();
+  statsEl.textContent = `${indexData.counts.built} accepted storyboard shots · ${indexData.counts.open} open tickets · ${indexData.total_storyboard_seconds}s full storyboard @ ${indexData.fps} fps`;
+  renderGrid(indexData.items);
+  applyFilter();
+  updateActivityLabels();
+  renderCredits(indexData.credits ?? []);
+  navigateToShot();
+  // The storyboard pushes the existing credits anchor down when the index arrives.
+  if (location.hash === '#credits') creditsEl.closest('section').scrollIntoView();
 }
 
 init().catch((err) => {

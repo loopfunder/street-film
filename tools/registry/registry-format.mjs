@@ -1,5 +1,6 @@
 // Project-owned registry formatter for street-film.
 // Validates every placed shots/<id>/shot.json, builds shots/index.json, and generates SVG storyboard cards.
+import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -82,6 +83,7 @@ export function buildIndexData(root = ROOT, { local = false } = {}) {
     let shot = null;
     let stats = null;
 
+    let preview = `thumbs/slot-${id}.svg`;
     if (existsSync(shotFile)) {
       const rawText = readFileSync(shotFile, 'utf8');
       const verdict = verifyShot({ itemId: id, rawText, spec: item.spec, manifest });
@@ -104,10 +106,11 @@ export function buildIndexData(root = ROOT, { local = false } = {}) {
         licence: verdict.meta.licence,
       };
       stats = verdict.stats;
+      const fileHash = createHash('sha256').update(rawText).digest('hex');
+      const stillPaths = [`shots/stills/${id}-${fileHash}.jpg`, `shots/stills/${id}.jpg`];
+      preview = stillPaths.find(path => existsSync(join(root, path))) ?? preview;
     }
 
-    const stillRel = `shots/stills/${id}.jpg`;
-    const preview = existsSync(join(root, stillRel)) ? stillRel : `thumbs/slot-${id}.svg`;
     items.push({
       id,
       item_id: id,
