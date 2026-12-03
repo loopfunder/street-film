@@ -1,0 +1,57 @@
+{
+  "shot_id": "s006",
+  "title": "South Facade Elevation Glide",
+  "note": "Level eye-height sidewalk tracking pass gliding east across the brownstone stoop and ground storefront bay in clear morning light.",
+  "licence": "CC-BY-4.0",
+  "scene": "orchard-street",
+  "fps": 24,
+  "frame_start": 394,
+  "frame_end": 455,
+  "lens_mm": 35,
+  "lighting_preset": "morning",
+  "placed_parts": [
+    "a026",
+    "a002"
+  ],
+  "camera_keyframes": [
+    {
+      "frame": 394,
+      "position": [
+        0.95,
+        1.85,
+        7.6
+      ],
+      "rotation_deg": [
+        4.0,
+        -7.5,
+        0
+      ]
+    },
+    {
+      "frame": 424,
+      "position": [
+        1.95,
+        1.85,
+        7.6
+      ],
+      "rotation_deg": [
+        4.0,
+        0.5,
+        0
+      ]
+    },
+    {
+      "frame": 455,
+      "position": [
+        2.95,
+        1.85,
+        7.6
+      ],
+      "rotation_deg": [
+        4.0,
+        8.5,
+        0
+      ]
+    }
+  ]
+}
