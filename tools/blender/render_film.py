@@ -74,7 +74,7 @@ def configure_cycles(scene, width, height, samples=14, exposure=0.05):
     scene.render.image_settings.quality = 92
     scene.view_settings.view_transform = "AgX"
     try:
-        scene.view_settings.look = "AgX - Medium High Contrast"
+        scene.view_settings.look = "AgX - High Contrast"
     except Exception:
         pass
     scene.view_settings.exposure = exposure
@@ -296,12 +296,29 @@ def make_brick_material():
     brick.inputs["Mortar Size"].default_value = 0.016
     brick.inputs["Brick Width"].default_value = 0.58
     brick.inputs["Row Height"].default_value = 0.20
+    noise = nt.nodes.new("ShaderNodeTexNoise")
+    noise.inputs["Scale"].default_value = 0.65
+    noise.inputs["Detail"].default_value = 6.0
+    noise.inputs["Roughness"].default_value = 0.65
+    mix = nt.nodes.new("ShaderNodeMix")
+    mix.data_type = "RGBA"
+    mix.blend_type = "MULTIPLY"
+    mix.inputs["Factor"].default_value = 0.42
+    mix.inputs["B"].default_value = (0.55, 0.48, 0.44, 1.0)
+    r_ramp = nt.nodes.new("ShaderNodeMapRange")
+    r_ramp.inputs["To Min"].default_value = 0.62
+    r_ramp.inputs["To Max"].default_value = 0.94
     bump = nt.nodes.new("ShaderNodeBump")
-    bump.inputs["Strength"].default_value = 0.24
-    bump.inputs["Distance"].default_value = 0.015
+    bump.inputs["Strength"].default_value = 0.52
+    bump.inputs["Distance"].default_value = 0.022
     nt.links.new(tc.outputs["Object"], mp.inputs["Vector"])
     nt.links.new(mp.outputs["Vector"], brick.inputs["Vector"])
-    nt.links.new(brick.outputs["Color"], bsdf.inputs["Base Color"])
+    nt.links.new(tc.outputs["Object"], noise.inputs["Vector"])
+    nt.links.new(noise.outputs["Fac"], mix.inputs["Factor"])
+    nt.links.new(brick.outputs["Color"], mix.inputs["A"])
+    nt.links.new(mix.outputs["Result"], bsdf.inputs["Base Color"])
+    nt.links.new(noise.outputs["Fac"], r_ramp.inputs["Value"])
+    nt.links.new(r_ramp.outputs["Result"], bsdf.inputs["Roughness"])
     nt.links.new(brick.outputs["Fac"], bump.inputs["Height"])
     nt.links.new(bump.outputs["Normal"], bsdf.inputs["Normal"])
     return mat
@@ -360,12 +377,39 @@ def build_orchard_scene(manifest, placed_parts, preset_name):
     brick_mat = make_brick_material()
     neighbor_mat = make_mat("NeighborBrick", (0.44, 0.30, 0.24), roughness=0.88)
     stone_mat = make_mat("LimestoneBand", (0.64, 0.59, 0.52), roughness=0.82)
-    dark_mat = make_mat("WindowGlass", (0.07, 0.09, 0.11), roughness=0.22, metallic=0.18)
-    cornice_mat = make_mat("PressedZincCornice", (0.16, 0.17, 0.18), roughness=0.52, metallic=0.55)
-    sidewalk_mat = make_mat("GraniteSidewalk", (0.56, 0.53, 0.48), roughness=0.86)
-    curb_mat = make_mat("SidewalkCurb", (0.46, 0.43, 0.39), roughness=0.84)
-    asphalt_mat = make_mat("StreetAsphalt", (0.13, 0.13, 0.14), roughness=0.88)
-    shop_mat = make_mat("StorefrontRecess", (0.09, 0.11, 0.10), roughness=0.28, metallic=0.16)
+    def make_wet_surface(name, col, r_min, r_max, scale=1.2, bump_s=0.18):
+        m = make_mat(name, col, roughness=r_max)
+        nt = m.node_tree
+        bs = nt.nodes["Principled BSDF"]
+        tc = nt.nodes.new("ShaderNodeTexCoord")
+        n = nt.nodes.new("ShaderNodeTexNoise")
+        n.inputs["Scale"].default_value = scale
+        n.inputs["Detail"].default_value = 7.0
+        n.inputs["Roughness"].default_value = 0.62
+        mr = nt.nodes.new("ShaderNodeMapRange")
+        mr.inputs["To Min"].default_value = r_min
+        mr.inputs["To Max"].default_value = r_max
+        bp = nt.nodes.new("ShaderNodeBump")
+        bp.inputs["Strength"].default_value = bump_s
+        bp.inputs["Distance"].default_value = 0.01
+        nt.links.new(tc.outputs["Object"], n.inputs["Vector"])
+        nt.links.new(n.outputs["Fac"], mr.inputs["Value"])
+        nt.links.new(mr.outputs["Result"], bs.inputs["Roughness"])
+        nt.links.new(n.outputs["Fac"], bp.inputs["Height"])
+        nt.links.new(bp.outputs["Normal"], bs.inputs["Normal"])
+        return m
+
+    dark_mat = make_mat("WindowGlass", (0.04, 0.06, 0.09), roughness=0.06, metallic=0.28)
+    warm_win = make_mat("WarmWindowGlass", (0.14, 0.11, 0.07), roughness=0.08, metallic=0.18)
+    warm_win.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = (1.0, 0.68, 0.32, 1.0)
+    warm_win.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 0.85
+    cornice_mat = make_mat("PressedZincCornice", (0.13, 0.14, 0.15), roughness=0.38, metallic=0.72)
+    sidewalk_mat = make_wet_surface("GraniteSidewalk", (0.38, 0.36, 0.33), 0.24, 0.76, scale=0.85, bump_s=0.22)
+    curb_mat = make_wet_surface("SidewalkCurb", (0.32, 0.30, 0.27), 0.35, 0.80, scale=1.4, bump_s=0.28)
+    asphalt_mat = make_wet_surface("StreetAsphalt", (0.065, 0.068, 0.075), 0.10, 0.58, scale=0.55, bump_s=0.25)
+    shop_mat = make_mat("StorefrontRecess", (0.10, 0.09, 0.07), roughness=0.07, metallic=0.22)
+    shop_mat.node_tree.nodes["Principled BSDF"].inputs["Emission Color"].default_value = (1.0, 0.72, 0.38, 1.0)
+    shop_mat.node_tree.nodes["Principled BSDF"].inputs["Emission Strength"].default_value = 0.65
 
     add_box_gltf("OrchardMainFacade", (10.17, 8.425, -7.375), (20.34, 16.71, 14.75), brick_mat)
     add_box_gltf("SouthNeighbor", (-8.0, 7.6, -7.4), (16.0, 15.2, 14.4), neighbor_mat)
@@ -378,7 +422,7 @@ def build_orchard_scene(manifest, placed_parts, preset_name):
         wy = 5.12 + fl * 3.1
         for col in range(6):
             wx = 1.9 + col * 3.25
-            add_box_gltf(f"WinRecess_{fl}_{col}", (wx, wy, 0.004), (1.02, 1.78, 0.03), dark_mat)
+            add_box_gltf(f"WinRecess_{fl}_{col}", (wx, wy, 0.004), (1.02, 1.78, 0.03), warm_win if ((fl + col) % 2 == 0) else dark_mat)
     add_box_gltf("SidewalkSlab", (10.0, -0.035, 1.70), (56.0, 0.21, 3.40), sidewalk_mat)
     add_box_gltf("StreetCurb", (10.0, -0.01, 3.46), (56.0, 0.24, 0.16), curb_mat)
     add_box_gltf("StreetAsphalt", (10.0, -0.29, 10.5), (68.0, 0.42, 14.2), asphalt_mat)
