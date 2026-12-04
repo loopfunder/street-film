@@ -3,7 +3,7 @@
   <defs><clipPath id="h"><rect x="10" y="6" width="160" height="22"/></clipPath></defs>
   <rect width="240" height="150" rx="8" fill="#181b21" stroke="#343a46" stroke-width="1"/>
   <rect x="10" y="34" width="220" height="84" rx="4" fill="#e7a98a" fill-opacity="0.22" stroke="#e7a98a" stroke-width="1.2"/>
-  <rect x="26" y="48" width="188" height="56" rx="2" fill="none" stroke="#e8e2d5" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+  <rect x="26" y="48" width="188" height="56" rx="2" fill="none" stroke="#e8e2d5" stroke-opacity="0.45" stroke-dasharray="none"/>
   <g clip-path="url(#h)">
     <text x="12" y="21" font-family="ui-sans-serif,system-ui,sans-serif" font-size="8.6" font-weight="600" fill="#f3efe6">S003 Dressed Stone Window Re…</text>
   </g>
@@ -11,5 +11,5 @@
   <text x="202" y="20" text-anchor="middle" font-family="ui-monospace,monospace" font-size="7.2" font-weight="600" fill="#111317">DAWN</text>
   <text x="120" y="80" text-anchor="middle" font-family="ui-monospace,monospace" font-size="8.5" fill="#f3efe6">orchard-street · 3.0s (72f)</text>
   <text x="12" y="137" font-family="ui-monospace,monospace" font-size="7.5" fill="#b4b9c2">F 174..245 · 45-75mm</text>
-  <text x="228" y="137" text-anchor="end" font-family="ui-monospace,monospace" font-size="7.5" fill="#e7a98a">OPEN</text>
+  <text x="228" y="137" text-anchor="end" font-family="ui-monospace,monospace" font-size="7.5" fill="#e7a98a">ACCEPTED</text>
 </svg>

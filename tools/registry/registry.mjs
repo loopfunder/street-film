@@ -16,7 +16,7 @@ export async function buildRegistry({ root, project, config, check, build }) {
   const isBundle = config.slotKind === 'bundle';
   for (const name of readdirSync(catalog).sort()) {
     const path = `${config.catalog}/${name}`;
-    if (path === config.index || name === '.gitkeep' || name === '.gitignore' || name === 'stills') continue;
+    if (path === config.index || name === '.gitkeep' || name === '.gitignore' || name === 'stills' || name === 'replay.jpg' || name === 'replay.webm') continue;
     const st = lstatSync(join(root, path));
     if (st.isSymbolicLink()) throw new Error(`unexpected symlink in catalogue: ${path}`);
     if (isBundle) {

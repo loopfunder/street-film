@@ -8,8 +8,8 @@
   "release_video": "release/street-film-v0.mp4",
   "counts": {
     "total": 24,
-    "built": 6,
-    "open": 18
+    "built": 14,
+    "open": 10
   },
   "credits": [
     {
@@ -27,11 +27,46 @@
       "maker": "~film-seed"
     },
     {
+      "shot_id": "s003",
+      "title": "Dressed Stone Window Reveal",
+      "scene": "orchard-street",
+      "lighting": "morning",
+      "maker": "msanchezgrice"
+    },
+    {
       "shot_id": "s004",
       "title": "Shadows Under the Fire Escape",
       "scene": "orchard-street",
       "lighting": "afternoon",
       "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s005",
+      "title": "Delancey Corner Bollards",
+      "scene": "orchard-street",
+      "lighting": "morning",
+      "maker": "msanchezgrice"
+    },
+    {
+      "shot_id": "s006",
+      "title": "South Facade Elevation Glide",
+      "scene": "orchard-street",
+      "lighting": "morning",
+      "maker": "msanchezgrice"
+    },
+    {
+      "shot_id": "s007",
+      "title": "Wrought-Iron Baluster Study",
+      "scene": "orchard-street",
+      "lighting": "afternoon",
+      "maker": "msanchezgrice"
+    },
+    {
+      "shot_id": "s010",
+      "title": "Curbline Looking South",
+      "scene": "orchard-street",
+      "lighting": "golden-hour",
+      "maker": "msanchezgrice"
     },
     {
       "shot_id": "s013",
@@ -46,6 +81,27 @@
       "scene": "blender-city",
       "lighting": "dusk",
       "maker": "~film-seed"
+    },
+    {
+      "shot_id": "s017",
+      "title": "Where the Bells Gather",
+      "scene": "blender-city",
+      "lighting": "dusk",
+      "maker": "msanchezgrice"
+    },
+    {
+      "shot_id": "s018",
+      "title": "The Long Way to the Dial",
+      "scene": "blender-city",
+      "lighting": "blue-hour",
+      "maker": "msanchezgrice"
+    },
+    {
+      "shot_id": "s021",
+      "title": "Six Lights Before Night",
+      "scene": "blender-city",
+      "lighting": "blue-hour",
+      "maker": "msanchezgrice"
     },
     {
       "shot_id": "s024",
@@ -192,10 +248,10 @@
       "frame_end": 245,
       "duration_frames": 72,
       "duration_seconds": 3,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s003.svg",
+      "preview": "shots/stills/s003-84f7251030830d530df5f4680fd39e7a96bdb898ec63ceb8a8b4ca597df8a3d7.jpg",
       "detail": {
         "summary": "A measured vertical crane rising past the ground-floor limestone belt course to rest on the arched brownstone window bay and its reflected morning sky.",
         "tier": "starter",
@@ -214,8 +270,31 @@
           "Composition rule: the window bay stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s003/shot.json",
+        "title": "Dressed Stone Window Reveal",
+        "note": "Measured vertical crane rising past the limestone belt course to frame the arched Level 1 brownstone window bay in morning light.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 174,
+        "frame_end": 245,
+        "duration_frames": 72,
+        "duration_seconds": 3,
+        "lens_mm": 52,
+        "lighting_preset": "morning",
+        "placed_parts": [
+          "a002"
+        ],
+        "keyframes": 3,
+        "travel_m": 1.24,
+        "peak_speed_m_s": 0.49,
+        "peak_accel_m_s2": 0.56,
+        "peak_ang_speed_deg_s": 3.84,
+        "peak_ang_accel_deg_s2": 4.41,
+        "bytes": 935
+      }
     },
     {
       "id": "s004",
@@ -291,10 +370,10 @@
       "frame_end": 393,
       "duration_frames": 64,
       "duration_seconds": 2.67,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s005.svg",
+      "preview": "shots/stills/s005-ffa72401acd2d8d17111c7b71a2992285badeec8940f776896ab023e631721e9.jpg",
       "detail": {
         "summary": "A knee-high slow push toward the matched pair of fluted cast-iron kerb bollards at the Delancey Street apron, letting the granite sidewalk texture fill the foreground.",
         "tier": "starter",
@@ -313,8 +392,31 @@
           "Composition rule: the corner bollards stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s005/shot.json",
+        "title": "Delancey Corner Bollards",
+        "note": "Knee-high slow push toward the cast-iron kerb bollards at the Delancey Street corner in crisp morning light.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 330,
+        "frame_end": 393,
+        "duration_frames": 64,
+        "duration_seconds": 2.67,
+        "lens_mm": 50,
+        "lighting_preset": "morning",
+        "placed_parts": [
+          "a001"
+        ],
+        "keyframes": 5,
+        "travel_m": 1.87,
+        "peak_speed_m_s": 1.07,
+        "peak_accel_m_s2": 2.18,
+        "peak_ang_speed_deg_s": 0.45,
+        "peak_ang_accel_deg_s2": 0.87,
+        "bytes": 1294
+      }
     },
     {
       "id": "s006",
@@ -328,10 +430,10 @@
       "frame_end": 455,
       "duration_frames": 62,
       "duration_seconds": 2.58,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s006.svg",
+      "preview": "shots/stills/s006-72e746102b06f60592583da991fe85fb964a47ba184712335ca6ea8818c8eb93.jpg",
       "detail": {
         "summary": "A level eye-height pass across the southern storefront bay connecting the stoop handrails to the upper-floor window rhythm in clear morning light.",
         "tier": "starter",
@@ -350,8 +452,32 @@
           "Composition rule: the stoop stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s006/shot.json",
+        "title": "South Facade Elevation Glide",
+        "note": "Level eye-height sidewalk tracking pass gliding east across the brownstone stoop and ground storefront bay in clear morning light.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 394,
+        "frame_end": 455,
+        "duration_frames": 62,
+        "duration_seconds": 2.58,
+        "lens_mm": 35,
+        "lighting_preset": "morning",
+        "placed_parts": [
+          "a026",
+          "a002"
+        ],
+        "keyframes": 3,
+        "travel_m": 2,
+        "peak_speed_m_s": 0.93,
+        "peak_accel_m_s2": 1.22,
+        "peak_ang_speed_deg_s": 7.46,
+        "peak_ang_accel_deg_s2": 9.73,
+        "bytes": 957
+      }
     },
     {
       "id": "s007",
@@ -365,10 +491,10 @@
       "frame_end": 527,
       "duration_frames": 72,
       "duration_seconds": 3,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s007.svg",
+      "preview": "shots/stills/s007-3848f3a15314a7ab092c411777f8fb40fbd4b69a87bdae214d39ce8c2445281c.jpg",
       "detail": {
         "summary": "A slow horizontal drift parallel to the fire-escape railing scrollwork, letting parallax separate the front balusters from the mortar joints behind them.",
         "tier": "starter",
@@ -387,8 +513,31 @@
           "Composition rule: the fire-escape balcony stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s007/shot.json",
+        "title": "Wrought-Iron Baluster Study",
+        "note": "Measured afternoon lateral glide studying the cast-iron fire-escape balusters and brick lintel shadows along the upper facade.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 456,
+        "frame_end": 527,
+        "duration_frames": 72,
+        "duration_seconds": 3,
+        "lens_mm": 55,
+        "lighting_preset": "afternoon",
+        "placed_parts": [
+          "a003"
+        ],
+        "keyframes": 3,
+        "travel_m": 1.87,
+        "peak_speed_m_s": 0.75,
+        "peak_accel_m_s2": 0.89,
+        "peak_ang_speed_deg_s": 5.68,
+        "peak_ang_accel_deg_s2": 6.39,
+        "bytes": 942
+      }
     },
     {
       "id": "s008",
@@ -476,10 +625,10 @@
       "frame_end": 743,
       "duration_frames": 68,
       "duration_seconds": 2.83,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s010.svg",
+      "preview": "shots/stills/s010-23301a33e1002beebbf078813937f8e2e65a810315c47d1718eb9e020ac71c1d.jpg",
       "detail": {
         "summary": "From the Delancey kerb bollards, look back along the entire granite curb and shadowed brick elevation as the afternoon sun drops toward the roofline.",
         "tier": "starter",
@@ -498,8 +647,32 @@
           "Composition rule: the corner bollards stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s010/shot.json",
+        "title": "Curbline Looking South",
+        "note": "Low sidewalk push-in along the Delancey curbline framing the cast-iron corner bollards in warm golden-hour light.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "orchard-street",
+        "frame_start": 676,
+        "frame_end": 743,
+        "duration_frames": 68,
+        "duration_seconds": 2.83,
+        "lens_mm": 45,
+        "lighting_preset": "golden-hour",
+        "placed_parts": [
+          "a001",
+          "a003"
+        ],
+        "keyframes": 3,
+        "travel_m": 1.85,
+        "peak_speed_m_s": 0.79,
+        "peak_accel_m_s2": 0.94,
+        "peak_ang_speed_deg_s": 7.23,
+        "peak_ang_accel_deg_s2": 9.38,
+        "bytes": 943
+      }
     },
     {
       "id": "s011",
@@ -791,10 +964,10 @@
       "frame_end": 1303,
       "duration_frames": 72,
       "duration_seconds": 3,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s017.svg",
+      "preview": "shots/stills/s017-2770fcc69dd8a647344092920e457b7fe7d3e3b699663cadb4d10e63366c12f6.jpg",
       "detail": {
         "summary": "Ascend smoothly beside the helical stone buttresses of the Spiral Belfry to frame the four suspended bronze bells inside the illuminated open arches.",
         "tier": "standard",
@@ -813,8 +986,36 @@
           "Composition rule: the belfry arches and bells stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s017/shot.json",
+        "title": "Where the Bells Gather",
+        "note": "The camera rises past the helical ribs, letting the bronze bells settle into view between two dusk arches.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 1232,
+        "frame_end": 1303,
+        "duration_frames": 72,
+        "duration_seconds": 3,
+        "lens_mm": 55,
+        "lighting_preset": "dusk",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 2,
+        "travel_m": 9.17,
+        "peak_speed_m_s": 3.87,
+        "peak_accel_m_s2": 3.05,
+        "peak_ang_speed_deg_s": 4.37,
+        "peak_ang_accel_deg_s2": 3.45,
+        "bytes": 612
+      }
     },
     {
       "id": "s018",
@@ -828,10 +1029,10 @@
       "frame_end": 1375,
       "duration_frames": 72,
       "duration_seconds": 3,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s018.svg",
+      "preview": "shots/stills/s018-a4f31dc7999168203e174d47dc8b37c7a40f47e75a54d82353289a2f31473ed0.jpg",
       "detail": {
         "summary": "Look across the boulevard from the Conservatory terraces toward the illuminated Roman dial of the Meridian Clock Tower as dusk deepens.",
         "tier": "standard",
@@ -850,8 +1051,36 @@
           "Composition rule: the Meridian Clock dials stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s018/shot.json",
+        "title": "The Long Way to the Dial",
+        "note": "A lateral crossing draws the two Meridian dials nearer while the darker tower behind them slips left into blue hour.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 1304,
+        "frame_end": 1375,
+        "duration_frames": 72,
+        "duration_seconds": 3,
+        "lens_mm": 48,
+        "lighting_preset": "blue-hour",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 2,
+        "travel_m": 17.61,
+        "peak_speed_m_s": 7.44,
+        "peak_accel_m_s2": 5.87,
+        "peak_ang_speed_deg_s": 4.52,
+        "peak_ang_accel_deg_s2": 3.57,
+        "bytes": 833
+      }
     },
     {
       "id": "s019",
@@ -939,10 +1168,10 @@
       "frame_end": 1597,
       "duration_frames": 78,
       "duration_seconds": 3.25,
-      "built": false,
-      "builder": null,
+      "built": true,
+      "builder": "msanchezgrice",
       "arrivedAt": null,
-      "preview": "thumbs/slot-s021.svg",
+      "preview": "shots/stills/s021-8b0c20a69df30a628ec4768bfa928512b754e61a71c4176619f3a9be34cd7f0e.jpg",
       "detail": {
         "summary": "A slow high crane rising away from the six-tower block as every lantern, clock dial, and observatory slit glows like embers across the dark grid.",
         "tier": "showcase",
@@ -961,8 +1190,36 @@
           "Composition rule: the district center stays inside frame."
         ]
       },
-      "shot": null,
-      "stats": null
+      "shot": {
+        "shotUrl": "shots/s021/shot.json",
+        "title": "Six Lights Before Night",
+        "note": "A high crane retreats along the district diagonal, leaving space between the belfry and conservatory as six illuminated landmarks settle into the blue grid.",
+        "licence": "CC-BY-4.0"
+      },
+      "stats": {
+        "scene": "blender-city",
+        "frame_start": 1520,
+        "frame_end": 1597,
+        "duration_frames": 78,
+        "duration_seconds": 3.25,
+        "lens_mm": 28,
+        "lighting_preset": "blue-hour",
+        "placed_parts": [
+          "p001",
+          "p002",
+          "p003",
+          "p013",
+          "p014",
+          "p015"
+        ],
+        "keyframes": 2,
+        "travel_m": 15.62,
+        "peak_speed_m_s": 6.09,
+        "peak_accel_m_s2": 4.43,
+        "peak_ang_speed_deg_s": 0.67,
+        "peak_ang_accel_deg_s2": 0.49,
+        "bytes": 889
+      }
     },
     {
       "id": "s022",
